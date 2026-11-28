@@ -39171,5 +39171,19 @@
     "flair": "Notable International News🌍",
     "provider": "Gemini",
     "timestamp": 1795877723.412806
+  },
+  "c7aa97512086088bb5288f6177b8b5e5": {
+    "is_relevant": true,
+    "reasoning": "This concerns significant updates to legal guidance for Crown Courts in England and Wales regarding sexual offence trials, which is a matter of clear public interest and legal policy.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1795903177.340885
+  },
+  "12b25290a94a9a85d68bff37d9e74c19": {
+    "is_relevant": true,
+    "reasoning": "This is a significant health policy and public administration story concerning a major scandal within the Scottish NHS and the response of the First Minister.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1795903187.51909
   }
 }
