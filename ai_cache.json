@@ -39122,5 +39122,54 @@
     "flair": "Breaking News",
     "provider": "Gemini",
     "timestamp": 1795845223.403818
+  },
+  "014ce024e32fe7c3fb52814763bfce8e": {
+    "is_relevant": true,
+    "reasoning": "This is a significant criminal case involving a homicide investigation in London that is of direct public interest.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1795877665.603419
+  },
+  "e442df72a951144745a1739dc9acba35": {
+    "is_relevant": true,
+    "reasoning": "This is a significant media ethics and public interest story involving a high-profile former public broadcaster, which has prompted official comment from Downing Street.",
+    "flair": "Culture",
+    "provider": "Gemini",
+    "timestamp": 1795877674.957431
+  },
+  "fae42921b5ea8c6f20aad32f7625f735": {
+    "is_relevant": false,
+    "reasoning": "This article concerns entertainment and music chart statistics, which falls under lifestyle/culture news rather than the hard news criteria required for this subreddit.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1795877684.961961
+  },
+  "5129a2738dfd8372955d378393d6cd3e": {
+    "is_relevant": false,
+    "reasoning": "This article is a sports match report/live blog, which falls under the category of sports coverage rather than hard news as defined by the criteria.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1795877692.615982
+  },
+  "dab38d3eefea43856e138c4cba8e6405": {
+    "is_relevant": true,
+    "reasoning": "The closure of the Captain Tom Foundation is a matter of significant public interest regarding charity regulation and accountability in the UK, directly following a long-running controversy involving a high-profile figure linked to the NHS.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1795877704.18172
+  },
+  "9233f98da03be572949c6adc81e264cf": {
+    "is_relevant": true,
+    "reasoning": "This report concerns a significant grievance regarding military operations in a UK town sensitive to a historical terrorist attack, involving an investigation and apology from the RAF.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1795877713.122433
+  },
+  "16270d29b7fccdf6106d1d3fc221049e": {
+    "is_relevant": true,
+    "reasoning": "This is significant international news involving the escalation of the Russia-Ukraine conflict into the Mediterranean, which impacts UK foreign policy and regional security interests.",
+    "flair": "Notable International News🌍",
+    "provider": "Gemini",
+    "timestamp": 1795877723.412806
   }
 }

@@ -1,8 +1,8 @@
 {
   "sources": {
     "Manual Submission": 4,
-    "BBC": 5628,
-    "Sky": 2842,
+    "BBC": 5630,
+    "Sky": 2843,
     "Telegraph": 1130,
     "Manual": 6,
     "BBC News US": 1282,
@@ -13,17 +13,17 @@
   },
   "categories": {
     "Politics": 5520,
-    "Crime & Legal": 2650,
+    "Crime & Legal": 2651,
     "Notable International": 39,
     "Economy": 344,
     "Sport": 595,
     "Royals": 468,
     "Immigration": 60,
     "Breaking News": 988,
-    "Culture": 117,
+    "Culture": 118,
     "Environment": 139,
     "Entertainment": 78,
     "Sports": 96,
-    "Notable International News🌍": 68
+    "Notable International News🌍": 69
   }
 }
