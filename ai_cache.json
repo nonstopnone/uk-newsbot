@@ -39185,5 +39185,40 @@
     "flair": "Politics",
     "provider": "Gemini",
     "timestamp": 1795903187.51909
+  },
+  "7dc390f5d4fa9d8e93d6f91a2ba82156": {
+    "is_relevant": true,
+    "reasoning": "This concerns a high-profile legal case involving a former senior public figure at the national broadcaster, which is a matter of significant public interest in the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1795951332.89856
+  },
+  "91755b2e29270db8e644ee7d71f3b500": {
+    "is_relevant": true,
+    "reasoning": "This is a significant national security and infrastructure issue impacting UK government services and millions of welfare and pension recipients.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1795951342.048947
+  },
+  "965da1a5014793d609bdf7333be83d7d": {
+    "is_relevant": false,
+    "reasoning": "This is a human interest lifestyle story about a beachcomber and does not constitute hard news relevant to UK public affairs, policy, or major events.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1795951351.18814
+  },
+  "c19e84bdbef6ef934373b693f6f0d8b9": {
+    "is_relevant": true,
+    "reasoning": "This is a significant public administration failure involving a major government contract and affecting 150,000 civil servants, which is a matter of clear UK political and economic importance.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1795951361.833569
+  },
+  "4039c240c2a037e7a3332d408551df8d": {
+    "is_relevant": false,
+    "reasoning": "This is a local civil property dispute between private individuals and does not constitute national hard news or a matter of significant public interest.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1795951370.936187
   }
 }
