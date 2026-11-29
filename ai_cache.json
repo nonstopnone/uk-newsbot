@@ -39220,5 +39220,61 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1795951370.936187
+  },
+  "917e6210925480b097b36b1bfe3e1dfd": {
+    "is_relevant": false,
+    "reasoning": "The article describes a match between two international rugby teams (France and South Africa) that does not involve any UK national teams, despite taking place at a UK venue.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1795981788.080982
+  },
+  "2446775d9697f8f1949a73c1e86ca4eb": {
+    "is_relevant": true,
+    "reasoning": "This is a report on the results of a major international sporting event involving British F1 drivers, which falls under the category of UK sport.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1795981798.7103
+  },
+  "c40553dc34498b8c981f811224e870af": {
+    "is_relevant": false,
+    "reasoning": "This is a sports match analysis and opinion column concerning the Scottish national rugby team's performance, which falls under sports commentary rather than hard news.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1795981967.189939
+  },
+  "7778070537e0f27119a6b499d911e051": {
+    "is_relevant": false,
+    "reasoning": "The article concerns an Irish athlete and local memorial events in Northern Ireland, which does not constitute hard UK news relevant to a national UK political, economic, or legal audience.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1795982088.430324
+  },
+  "a27bbbf76bf7409da3cbaf41ce85f460": {
+    "is_relevant": true,
+    "reasoning": "This is a significant criminal case involving a murder charge and active legal proceedings in London.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1795982097.74866
+  },
+  "548b2022f327c0ea79c0ba137df6a140": {
+    "is_relevant": true,
+    "reasoning": "The involvement of a high-profile former BBC news presenter and the direct criticism from a serving UK Cabinet minister regarding media ethics and public broadcasting standards make this a matter of significant national interest.",
+    "flair": "Culture",
+    "provider": "Gemini",
+    "timestamp": 1795982106.634382
+  },
+  "278732db091c7086106ebeb2d173dae0": {
+    "is_relevant": true,
+    "reasoning": "This is a report on UK government policy regarding legislative priorities and the removal of peerages, which is a matter of direct political accountability.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1795982118.324984
+  },
+  "45396b06b132c3322dd71aa1da31c1fe": {
+    "is_relevant": true,
+    "reasoning": "This involves a public order incident and police intervention at a major UK sporting institution, which qualifies as relevant hard news under crime/public safety.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1795982140.231287
   }
 }
