@@ -1,6 +1,3 @@
-2026-11-23T10:08:39.971336+00:00|https://www.bbc.co.uk/news/articles/c9e851dn8516o|manchesters coop live evacuated after unknown substance let off in crowd|e89e4f2990fe96bf20bb2c6308c629aa
-2026-11-23T10:08:42.372280+00:00|https://www.bbc.co.uk/news/articles/cvlyj3rn201xo|pip assessments need fundamental overhaul report to say|05017be1132cf2834ce6cff394cc3e7a
-2026-11-23T10:08:44.719907+00:00|https://www.telegraph.co.uk/global-health/science-and-disease/midges-pose-a-growing-health-threat-to-britons-experts-warn|midges pose a growing health threat to britons experts warn|6ce47499bb446a18fa8cbc64534598d8
 2026-11-23T22:25:05.498243+00:00|https://www.bbc.co.uk/news/articles/cqr7gzmgm33ko|burnham does not view wales as an equal nation claims first minister|687123a9ddaed86f04acc602787c0b87
 2026-11-23T22:25:07.911706+00:00|https://www.bbc.co.uk/news/articles/ck3rgp4gv9pxo|us rapper postpones two arena shows after manchester evacuation|5dc356eb0e4f51c85cc87fb0ddb56167
 2026-11-24T06:53:34.378946+00:00|https://www.bbc.co.uk/news/articles/c9rkg2j8nnveo|vapes seized in schools spiked with drugs met says|05d89d6882c273581554f2fab30bb63d
@@ -53,3 +50,5 @@
 2026-11-30T01:46:05.075427+00:00|https://www.bbc.co.uk/news/articles/cke893p1zz86o|restrict sale of smart glasses before its too late say lib dems|f296d2d8476e44d14c8d361c91e7e514
 2026-11-30T01:46:07.731687+00:00|https://www.bbc.co.uk/news/articles/cm93rdv2237vo|samaritans boss rejects calls to halt closures despite row with volunteers|2d2cc480a3690b3d51fda1d45532860e
 2026-11-30T01:46:10.367111+00:00|https://www.telegraph.co.uk/football/2026/11/29/arsenal-vs-man-city-live-score-latest-premier-league-update|man city robbed by two extraordinary decisions to let arsenal off the hook|355cae1a58ebb77611bc9a965d2339e8
+2026-11-30T10:54:55.267483+00:00|https://www.bbc.co.uk/news/articles/crm4rygl4m3o|should i fix my energy bill four things to consider as prices soar|b5153bd48eb3853611d6d54be517790a
+2026-11-30T10:54:57.830114+00:00|https://www.bbc.co.uk/news/articles/cxvg275y9de8o|dwp deploys 600 extra staff with services still offline after cyber attack|2222503e1265984cd795a825b04a317f
