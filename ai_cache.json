@@ -39276,5 +39276,40 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1795982140.231287
+  },
+  "f296d2d8476e44d14c8d361c91e7e514": {
+    "is_relevant": true,
+    "reasoning": "This is a significant UK political story regarding proposed legislative action on technology privacy and public safety, involving an official policy call by a major political party and a response from the Home Office.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1796003126.340349
+  },
+  "2d2cc480a3690b3d51fda1d45532860e": {
+    "is_relevant": true,
+    "reasoning": "This is a significant national news story regarding a major UK-wide charity restructuring that directly impacts public health services and has prompted intervention from UK Members of Parliament.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1796003134.369025
+  },
+  "c111b7a6b96fe1aaf806956112f87d45": {
+    "is_relevant": true,
+    "reasoning": "This is a significant national infrastructure and public service disruption affecting millions of UK citizens, which falls under government and economic stability.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1796003144.93492
+  },
+  "b56b97b3f2b2810afa8d04067f41902e": {
+    "is_relevant": true,
+    "reasoning": "This is a significant local political development involving a party leader and council administrative integrity, which is relevant to UK political discourse.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1796003155.2239
+  },
+  "553fbd0960948cfdd6340de7f8cddd60": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest story concerning individual small business experiences rather than hard news impacting national policy, the economy, or the public interest.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796003164.380694
   }
 }
