@@ -39318,5 +39318,47 @@
     "flair": "Breaking News",
     "provider": "Gemini",
     "timestamp": 1796036094.25947
+  },
+  "674b247c9923113b485a3117c4da31eb": {
+    "is_relevant": false,
+    "reasoning": "This is a consumer-focused shopping guide and sales promotion, which is classified as fluff/lifestyle content rather than hard news.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796082792.104153
+  },
+  "adff263623fcc5d624cb8f6d9b6dea5c": {
+    "is_relevant": true,
+    "reasoning": "The article concerns the ongoing UK legal proceedings and extradition efforts regarding high-profile charges of rape and sex trafficking.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796082801.185262
+  },
+  "76b87215969e30cbafb0c7e612b0542b": {
+    "is_relevant": true,
+    "reasoning": "The article concerns UK government policy, national security regarding a cyber attack on the DWP, and the Prime Minister's legislative agenda on AI safety.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1796082811.829339
+  },
+  "94c3fa7b84530ba18b83c76043a73d7c": {
+    "is_relevant": true,
+    "reasoning": "The article reports on a criminal burglary at a Royal residence and includes details regarding the immigration status of the offenders, making it highly relevant to UK crime and security.",
+    "flair": "Royals",
+    "provider": "Gemini",
+    "timestamp": 1796082821.454699
+  },
+  "e34fd799f03d9e78b80578d5fc826342": {
+    "is_relevant": true,
+    "reasoning": "This relates to a major UK legal and public policy scandal involving a state-owned entity and active police investigation.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796082832.547302
+  },
+  "b6d6b2375807243be043f3aa7e3d5076": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report concerning a systemic failure in data protection within a UK public health board (NHS Wales) and involves serious criminal history relevant to public interest.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796082841.867328
   }
 }
