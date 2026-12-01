@@ -39360,5 +39360,82 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1796082841.867328
+  },
+  "6f6e05f80b3f00de80e6c7ee1e5073e2": {
+    "is_relevant": true,
+    "reasoning": "The resignation of a board member from a major UK public service broadcaster due to a high-profile editorial controversy is a significant event concerning UK media governance and public interest.",
+    "flair": "Culture",
+    "provider": "Gemini",
+    "timestamp": 1796132481.168729
+  },
+  "225035c805f26539f578d32cd7a744e5": {
+    "is_relevant": true,
+    "reasoning": "This is a significant international security incident involving the UK ambassador and British government assets, which is of clear and material importance to the UK.",
+    "flair": "Notable International News🌍",
+    "provider": "Gemini",
+    "timestamp": 1796132492.190787
+  },
+  "674771cbc9f9f51aa460491b8e7eb75b": {
+    "is_relevant": true,
+    "reasoning": "This is a significant breaking news event involving the tragic loss of life in Northern Ireland, a key part of the United Kingdom.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1796132500.283208
+  },
+  "612d081389aa7b6adfd17fa53d5ebfe0": {
+    "is_relevant": true,
+    "reasoning": "This is a significant staffing development at a major UK football club, which falls under UK sport news.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1796132513.098518
+  },
+  "ac31129fdee986971adc0e5fa22adcef": {
+    "is_relevant": true,
+    "reasoning": "The detention of British citizens by a foreign state is a matter of significant national interest and foreign policy concern for the UK government.",
+    "flair": "Notable International News🌍",
+    "provider": "Gemini",
+    "timestamp": 1796132554.549662
+  },
+  "79d5fa849aad913dfdd5b89faf144bad": {
+    "is_relevant": false,
+    "reasoning": "This is a local human-interest story regarding the funeral of a reality television personality and does not constitute hard news of national significance.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796132568.82226
+  },
+  "299b7a6d15bbea2ffee24282c9fe1754": {
+    "is_relevant": true,
+    "reasoning": "This concerns a significant ongoing criminal investigation and legal process regarding a major miscarriage of justice in the UK, directly involving the Crown Prosecution Service.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796132612.293784
+  },
+  "94b5e51454b307c4641f8f02d3caa25f": {
+    "is_relevant": true,
+    "reasoning": "The article concerns a formal legal process (inquest) within the UK judicial system involving a prominent British public figure, which constitutes matters of legal and public interest.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796133583.704844
+  },
+  "532fe21638ddc0bbbe404dcf66f33c6a": {
+    "is_relevant": true,
+    "reasoning": "This is a significant, time-sensitive emergency event involving major infrastructure disruption and rescue operations in Scotland.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1796133596.630963
+  },
+  "d65ea95d3fa4f3c06d461d4e632dc2eb": {
+    "is_relevant": true,
+    "reasoning": "This is a significant economic and infrastructure story concerning the UK's largest water provider, impacting millions of customers and involving potential government intervention.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1796133803.290608
+  },
+  "cc43113c2c6ca9c20569e0f26c2ece24": {
+    "is_relevant": true,
+    "reasoning": "This is a significant update regarding a major legal and regulatory case involving a Premier League club, which falls under sports news and the associated impact on the UK sporting landscape.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1796133825.970714
   }
 }
