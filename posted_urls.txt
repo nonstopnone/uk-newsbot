@@ -1,11 +1,3 @@
-2026-11-24T18:38:51.145069+00:00|https://www.bbc.co.uk/news/articles/cm4gn6gn9057o|disability benefit review calls for closer link with claimant costs|4ccd670273fe9900bd8fde6c006797af
-2026-11-24T18:38:53.565861+00:00|https://www.bbc.co.uk/news/articles/cq2e83egrez3o|record 5200 heatlinked deaths estimated in england this year|9e45303bc01aa09cf36118495d59a6af
-2026-11-25T02:55:02.443814+00:00|https://www.bbc.co.uk/news/articles/cwgkl31kmnddo|ministers ask public for views on changing age of consent|64d96a2f1128289bd75fbe9131f6e438
-2026-11-25T02:55:05.013631+00:00|https://www.bbc.co.uk/news/articles/crq5v3g5jq13o|uk papers pip benefits not fit for purpose and royal security scare|808379f5ff4382f8ee230fc4da13f5e4
-2026-11-25T12:06:35.908502+00:00|https://www.bbc.co.uk/news/articles/cvwy0rg343j7o|racism misogyny and homophobia remain in met force report finds|9452f73d93a8264ebc4bb06b28ce84bf
-2026-11-25T12:06:38.506210+00:00|https://www.bbc.co.uk/news/articles/cx987j6e26elo|influencers hit back at criticism of downing street videos|461412965da0207ede4cc4504c035d50
-2026-11-25T12:06:40.959030+00:00|https://news.sky.com/story/raheem-sterling-given-suspended-sentence-for-dangerous-driving-in-lamborghini-13616319|raheem sterling avoids jail after admitting dangerous driving in lamborghini|51ba3ff950ca116fcc34fd933fa30573
-2026-11-25T12:06:43.599749+00:00|https://news.sky.com/story/eurostar-trains-cancelled-and-delayed-over-unannounced-strike-action-13616317|eurostar trains cancelled and delayed over unannounced strike action|7c4b7e70c79caadd100c4bbebf36691c
 2026-11-25T21:25:30.389288+00:00|https://www.bbc.co.uk/news/articles/cm3vgdn037z4o|poundland collapses putting 11000 jobs at risk|99c8cc60a9574d65e952b810d98d9f43
 2026-11-25T21:25:33.023823+00:00|https://www.bbc.co.uk/news/articles/cqze7yjxy0ngo|body found in search for missing 20yearold woman|2304371b2282339031ad3e297fb8b063
 2026-11-26T03:54:13.328122+00:00|https://www.bbc.co.uk/news/articles/c98r7p65edvgo|uk government set to publish new treaties agreed with eu|c4ac30f1ff20120bbe8dce9838fe98c7
@@ -57,3 +49,7 @@
 2026-12-01T14:03:49.144278+00:00|https://www.bbc.co.uk/news/articles/c9vg28l85ev1o|uk ambassadors residence in kyiv hit by shrapnel in russian attack|225035c805f26539f578d32cd7a744e5
 2026-12-01T14:03:51.636928+00:00|https://news.sky.com/story/manchester-united-director-of-football-jason-wilcox-leaves-club-13618738|manchester united director of football jason wilcox leaves club|612d081389aa7b6adfd17fa53d5ebfe0
 2026-12-01T14:03:53.974614+00:00|https://news.sky.com/story/british-couple-detained-in-iran-resume-hunger-strike-13618727|british couple detained in iran resume hunger strike|ac31129fdee986971adc0e5fa22adcef
+2026-12-02T12:16:52.747860+00:00|https://www.bbc.co.uk/news/articles/cr89487pl9xyo|sir michael caine blew the doors off life royal family leads tributes to acting legend|e5d5c2381908799817047c98d8de10c1
+2026-12-02T12:16:55.350071+00:00|https://www.bbc.co.uk/news/articles/ckreg328zy25o|former church worker to face murder retrial over death of university lecturer|50701d3bde9d600799a94bed0504cf8b
+2026-12-02T12:16:57.771403+00:00|https://news.sky.com/story/former-church-warden-convicted-of-murder-to-face-retrial-after-supreme-court-rules-conviction-unsafe-13619061|man jailed for murder to face retrial after conviction ruled unsafe|55944b376b3d08bd77b55757e9b731ce
+2026-12-02T12:17:00.175677+00:00|https://news.sky.com/story/henry-nowaks-killer-loses-bid-to-take-appeal-to-supreme-court-13619055|henry nowaks killer loses bid to take appeal to supreme court|f292b309f57de598c0fa59e9b16d2195

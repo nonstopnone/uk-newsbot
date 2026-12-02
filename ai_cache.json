@@ -39437,5 +39437,40 @@
     "flair": "Sport",
     "provider": "Gemini",
     "timestamp": 1796133825.970714
+  },
+  "50701d3bde9d600799a94bed0504cf8b": {
+    "is_relevant": true,
+    "reasoning": "This is a significant UK legal update concerning a high-profile murder conviction and a subsequent Supreme Court ruling on a retrial.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796213735.969073
+  },
+  "b9d5e39909cf87cf2f90172902a091d3": {
+    "is_relevant": true,
+    "reasoning": "This is a significant media and public interest story involving a high-profile criminal case and regulatory concerns about broadcasting ethics in the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796213767.896639
+  },
+  "55944b376b3d08bd77b55757e9b731ce": {
+    "is_relevant": true,
+    "reasoning": "This is a significant legal development involving a murder conviction and a ruling by the Supreme Court, which is highly relevant to UK justice and legal reporting.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796213782.582613
+  },
+  "f292b309f57de598c0fa59e9b16d2195": {
+    "is_relevant": true,
+    "reasoning": "This is a significant update regarding a UK criminal court case and judicial proceedings.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796213803.445845
+  },
+  "5e29daa7b8b1e6e6b4a8a7a3a0ab8697": {
+    "is_relevant": false,
+    "reasoning": "This article concerns a recurring seasonal programming tradition for a radio show and is considered lifestyle/entertainment filler rather than hard news of significant UK public interest.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796213812.203995
   }
 }
