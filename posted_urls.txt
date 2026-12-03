@@ -1,11 +1,3 @@
-2026-11-25T21:25:30.389288+00:00|https://www.bbc.co.uk/news/articles/cm3vgdn037z4o|poundland collapses putting 11000 jobs at risk|99c8cc60a9574d65e952b810d98d9f43
-2026-11-25T21:25:33.023823+00:00|https://www.bbc.co.uk/news/articles/cqze7yjxy0ngo|body found in search for missing 20yearold woman|2304371b2282339031ad3e297fb8b063
-2026-11-26T03:54:13.328122+00:00|https://www.bbc.co.uk/news/articles/c98r7p65edvgo|uk government set to publish new treaties agreed with eu|c4ac30f1ff20120bbe8dce9838fe98c7
-2026-11-26T03:54:15.697874+00:00|https://www.bbc.co.uk/news/articles/cmj4reknwv9eo|uk papers sixday streak smashes global temperature record and gord speed|4ad2f4c18738690347e161c88fd42784
-2026-11-26T03:54:18.137222+00:00|https://news.sky.com/story/uk-weather-met-office-warns-of-fewer-frosts-and-more-hot-days-because-of-climate-change-13616621|uk can expect fewer frosts and more hot days|39c95a3f843002fc7fa4a24aa908c879
-2026-11-26T13:31:43.011536+00:00|https://www.bbc.co.uk/news/articles/cvrlgznd9z4po|uk reservists contacted as threat environment rises streeting says|9ef512383fb64b1787f40128b34f555a
-2026-11-26T13:31:45.810884+00:00|https://www.bbc.co.uk/news/articles/c8n50e4z9559o|double jeopardy killer recommended for release from prison|ab9cb0cf6a38858826a5e5e5d888666e
-2026-11-26T13:31:48.304306+00:00|https://news.sky.com/story/uk-writes-to-veterans-to-ready-them-for-possibility-of-mobilisation-13616692|uk writes to veterans to ready them for possibility of mobilisation|bbe4dc103efedb918b29cc4afc88ac16
 2026-11-26T22:44:56.352755+00:00|https://www.bbc.co.uk/news/articles/ck792l8ndqyqo|burnham says uk net migration now under sufficient control|20112cc3a5d2959de57d667dd6bee00b
 2026-11-26T22:44:58.812550+00:00|https://www.bbc.co.uk/news/articles/cvglrn4p1np0o|burnham joined by former pms at widdecombe service|9e8f46893cc590ce8aa48986ed326aed
 2026-11-27T04:43:50.502320+00:00|https://news.sky.com/story/mod-severely-lacks-skills-and-expertise-to-improve-military-housing-watchdog-warns-13616831|mod severely lacks expertise to improve military housing|67c3b8e32e3e7de8edda8762bd879e17
@@ -53,3 +45,6 @@
 2026-12-02T12:16:55.350071+00:00|https://www.bbc.co.uk/news/articles/ckreg328zy25o|former church worker to face murder retrial over death of university lecturer|50701d3bde9d600799a94bed0504cf8b
 2026-12-02T12:16:57.771403+00:00|https://news.sky.com/story/former-church-warden-convicted-of-murder-to-face-retrial-after-supreme-court-rules-conviction-unsafe-13619061|man jailed for murder to face retrial after conviction ruled unsafe|55944b376b3d08bd77b55757e9b731ce
 2026-12-02T12:17:00.175677+00:00|https://news.sky.com/story/henry-nowaks-killer-loses-bid-to-take-appeal-to-supreme-court-13619055|henry nowaks killer loses bid to take appeal to supreme court|f292b309f57de598c0fa59e9b16d2195
+2026-12-03T15:48:30.164418+00:00|https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o|electricity grid operator boss resigns as government backs fresh leadership|e980ddb96865957f197eb8ff1c7853d9
+2026-12-03T15:48:32.655648+00:00|https://news.sky.com/story/man-acquitted-of-edinburgh-knife-attacks-on-mental-health-grounds-13619548|man acquitted of knife attacks on mental health grounds|a4198d4eb1b21488888483274f9e9815
+2026-12-03T15:48:35.365812+00:00|https://www.bbc.co.uk/news/articles/cqj3kv0ym4jgo|early flu surge sees record number of patients in hospital for this time of year|8efcbcef96748ff8feda12c4d3c3064c

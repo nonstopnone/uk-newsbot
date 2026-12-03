@@ -39472,5 +39472,19 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1796213812.203995
+  },
+  "e980ddb96865957f197eb8ff1c7853d9": {
+    "is_relevant": true,
+    "reasoning": "This is a significant update regarding the leadership and operational integrity of the body responsible for the UK's national electricity grid, which directly impacts national infrastructure.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1796312049.60192
+  },
+  "a4198d4eb1b21488888483274f9e9815": {
+    "is_relevant": true,
+    "reasoning": "This is a significant legal outcome regarding a violent crime case in Scotland, which falls under the category of UK justice and legal news.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796312844.256954
   }
 }
