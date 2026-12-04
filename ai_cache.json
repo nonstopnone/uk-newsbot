@@ -39514,5 +39514,68 @@
     "flair": "Breaking News",
     "provider": "Gemini",
     "timestamp": 1796374266.200443
+  },
+  "e21eb9ef60d1796b03e8b94bc0640038": {
+    "is_relevant": true,
+    "reasoning": "This is a significant, breaking report concerning a death during a small boat crossing, which is a major matter of UK public policy and security.",
+    "flair": "Immigration",
+    "provider": "Gemini",
+    "timestamp": 1796405944.301569
+  },
+  "f6454d25d2b5d10d32eb2a1431a6efba": {
+    "is_relevant": true,
+    "reasoning": "This is a significant criminal sentencing in a UK court concerning a premeditated murder, falling directly under the crime and legal category.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796405953.56305
+  },
+  "f68915d5eeb7209b996e905d40dadcfa": {
+    "is_relevant": true,
+    "reasoning": "This is a significant legal ruling involving the UK media regulator and the former Prime Minister, concerning impartiality rules and broadcasting standards.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796405960.588465
+  },
+  "eb4640c484e5b55713a63ba624f3a7a3": {
+    "is_relevant": true,
+    "reasoning": "This is a significant event involving immigration and border safety, which is a major focus of UK national policy and public interest.",
+    "flair": "Immigration",
+    "provider": "Gemini",
+    "timestamp": 1796405988.584545
+  },
+  "0abc60a2cbfc9a48a41e953c55a27634": {
+    "is_relevant": true,
+    "reasoning": "This is a significant criminal case involving a murder trial and sentencing within the UK justice system.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796405998.691819
+  },
+  "29922c374efffd20d8368274ee93a647": {
+    "is_relevant": false,
+    "reasoning": "This is a regional lifestyle and agricultural innovation story that does not constitute hard news or have a material impact on the wider UK political or economic landscape.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796406009.474597
+  },
+  "dd518f92e2e76c3a1f7dfc7caca8b157": {
+    "is_relevant": true,
+    "reasoning": "The article reports on a significant law enforcement operation within the UK concerning people smuggling, which directly relates to national security and border policy.",
+    "flair": "Immigration",
+    "provider": "Gemini",
+    "timestamp": 1796406018.730811
+  },
+  "9b68425d705cbb34cecebadd8a7d9ee6": {
+    "is_relevant": true,
+    "reasoning": "The article details a significant initiative involving the King and major tech corporations to establish governance frameworks for AI development within the UK context.",
+    "flair": "Royals",
+    "provider": "Gemini",
+    "timestamp": 1796406030.488183
+  },
+  "976fde301c3c2d4bfc81d557f8fc96d4": {
+    "is_relevant": true,
+    "reasoning": "The article reports on a High Court ruling regarding government immigration policy and the use of infrastructure for housing asylum seekers, which is a matter of significant UK public interest.",
+    "flair": "Immigration",
+    "provider": "Gemini",
+    "timestamp": 1796406040.42322
   }
 }

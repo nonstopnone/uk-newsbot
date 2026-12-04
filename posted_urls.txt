@@ -1,6 +1,3 @@
-2026-11-27T14:38:29.742749+00:00|https://www.bbc.co.uk/news/articles/ck1l0e946dqmo|what we know about department for work and pensions cyber incident|01b98aa33abed20be3ccf6117f39b961
-2026-11-27T14:38:32.326449+00:00|https://www.bbc.co.uk/news/articles/ckjwj6p6n597o|beach attacker sentenced to 10 years after victim 17 loses leg in bank holiday stabbing|ba2db61e3c6d3e368255eb5708f04e17
-2026-11-27T14:38:34.884721+00:00|https://www.telegraph.co.uk/cricket/2026/11/27/australia-v-england-score-and-updates-from-third-t20|australia embarrassed by remarkable overton spell|729190d7cace52c63f78d737757de42a
 2026-11-27T23:09:06.848242+00:00|https://www.telegraph.co.uk/football/2026/11/27/nottingham-forest-chelsea-team-news-build-up-premier-league|alonso crisis deepens as chaotic chelsea lose and fans taunt own player|fff3b53c7e5222140c75f0e6e38da396
 2026-11-27T23:09:09.225226+00:00|https://www.telegraph.co.uk/rugby-union/2026/11/27/ireland-v-australia-score-updates-nations-championship|dominant ireland down australia in nations championship|d5ed9cf5378bdc4e653fe7904fb162cb
 2026-11-27T23:09:11.719648+00:00|https://news.sky.com/story/kate-in-tears-over-her-childrens-voice-messages-in-cancer-documentary-13617149|kate in tears over her childrens voice messages in cancer documentary|ea20b151d9305f377dfd8c81babb63ab
@@ -45,3 +42,7 @@
 2026-12-03T15:48:35.365812+00:00|https://www.bbc.co.uk/news/articles/cqj3kv0ym4jgo|early flu surge sees record number of patients in hospital for this time of year|8efcbcef96748ff8feda12c4d3c3064c
 2026-12-04T08:51:07.418515+00:00|https://www.bbc.co.uk/news/articles/cm5y1526nr29o|us concerned by reported plans to extend bbc licence fee to streaming platforms|e5285a850da7ed1a8064216d765dd111
 2026-12-04T08:51:10.009463+00:00|https://www.bbc.co.uk/news/articles/cm868vjl9502o|who are the winners and losers from the scottish budget|3a87b06d0e57ec318138c446f786eea8
+2026-12-04T17:40:41.067269+00:00|https://www.bbc.co.uk/news/articles/cx4gn01ypemno|girl dies after channel small boat crossing attempt|e21eb9ef60d1796b03e8b94bc0640038
+2026-12-04T17:40:43.663187+00:00|https://www.bbc.co.uk/news/videos/cwx2ep92kmldo|the crime that saw dexter killer handed a life sentence|f6454d25d2b5d10d32eb2a1431a6efba
+2026-12-04T17:40:46.131094+00:00|https://news.sky.com/story/child-migrant-dies-after-incident-on-small-boat-in-english-channel-13620003|child migrant dies after incident on small boat in english channel|eb4640c484e5b55713a63ba624f3a7a3
+2026-12-04T17:40:48.597677+00:00|https://news.sky.com/story/three-iraqi-nationals-arrested-in-uk-as-part-of-major-international-people-smuggling-investigation-13619980|three men arrested in uk as part of major international people smuggling investigation|dd518f92e2e76c3a1f7dfc7caca8b157
