@@ -1,4 +1,3 @@
-2026-11-27T14:53:46.826227+00:00|https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss|Hundreds of thousands still without power after storms hit US on Thanksgiving|48ca6f78a417e7098e7b3c3c226aa90d
 2026-11-27T23:01:27.320174+00:00|https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss|Marching bands scramble to cover NYC costs after parade rearranged|4ba8a36496ebf8f7ae403ae942db593a
 2026-11-28T04:39:07.392927+00:00|https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss|Two American Airlines planes clip wings before takeoff at Reagan airport in 'tense' moment|cef35137c0bc32f3ee6729dc6b6b9486
 2026-11-28T21:26:00.057796+00:00|https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss|Macy's Thanksgiving Day Parade returns for 100th year after historic postponement|342302c142aa341635eafdeb77ca7c40
@@ -14,3 +13,6 @@
 2026-12-03T11:56:45.882876+00:00|https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss|Heavyweight great Louis given posthumous pardon by Trump|11e83f26f9f448baed4abf82e084f7b6
 2026-12-04T07:40:19.629133+00:00|https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss|Jensen Huang says AI chips were smuggled into China in bruising Senate hearing|ddc41aa19c135cf9fe4fbbda432ea994
 2026-12-04T07:40:25.357398+00:00|https://news.sky.com/story/jensen-huangs-capitol-hill-roasting-13619791|Jensen Huang's Capitol Hill roasting|07269bb7cad7d778618cd20840741795
+2026-12-04T16:27:37.296466+00:00|https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss|Surprise 6,000 fall in US jobs in November ahead of Fed rate decision|2bc8282286b68372efc12ffb54b1f421
+2026-12-04T16:27:43.017772+00:00|https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss|Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress|7ff6439ec603f1994323c27d14dcd628
+2026-12-04T16:27:48.515615+00:00|https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss|Two people and dog rescued from fast moving floodwaters in Arizona|291c78086e10f37991167ee5dc1890a7
