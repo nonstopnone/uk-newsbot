@@ -39486,5 +39486,33 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1796312844.256954
+  },
+  "a4e4fb53a6338b12fcabd946efdfa59e": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle/health advice article and does not constitute hard news or a matter of significant public interest.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796374235.540992
+  },
+  "e5285a850da7ed1a8064216d765dd111": {
+    "is_relevant": true,
+    "reasoning": "The article addresses potential changes to the BBC funding model and UK government policy, which has prompted formal diplomatic concern from the US, making it relevant to UK politics and the economy.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1796374246.064654
+  },
+  "0baaf9bacca4160a9b8b0d9683aa1396": {
+    "is_relevant": false,
+    "reasoning": "This is a regional lifestyle and environmental report that does not constitute hard news regarding UK politics, security, or national infrastructure.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796374255.237308
+  },
+  "39492dd24942e34cfaf54665316154ed": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on the failure of critical national infrastructure affecting thousands of UK households, involving whistleblower allegations of negligence at a major utility company.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1796374266.200443
   }
 }
