@@ -39626,5 +39626,19 @@
     "flair": "Breaking News",
     "provider": "Gemini",
     "timestamp": 1796492465.817359
+  },
+  "c9735830a85d84bc63828bf954da8adc": {
+    "is_relevant": true,
+    "reasoning": "The article concerns the official actions of the British monarch, which falls under the category of news regarding the Royal Family.",
+    "flair": "Royals",
+    "provider": "Gemini",
+    "timestamp": 1796514195.784675
+  },
+  "bfac9a893a663f23b1c1714063a6e602": {
+    "is_relevant": true,
+    "reasoning": "This report concerns ongoing fatal incidents in the English Channel, which is a major issue regarding UK border security and immigration policy.",
+    "flair": "Immigration",
+    "provider": "Gemini",
+    "timestamp": 1796514206.500605
   }
 }
