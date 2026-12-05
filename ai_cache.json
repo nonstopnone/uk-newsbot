@@ -39577,5 +39577,26 @@
     "flair": "Immigration",
     "provider": "Gemini",
     "timestamp": 1796406040.42322
+  },
+  "2a26400ebe879bf28ee69019c8e2e3ae": {
+    "is_relevant": true,
+    "reasoning": "This concerns a significant shift in UK local political representation involving a high-profile elected official and a national political party.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1796430605.303894
+  },
+  "1c65a35a4613cc368585fad706e6bec7": {
+    "is_relevant": false,
+    "reasoning": "This is a human interest/personal tragedy story. It does not qualify as hard news of national significance to the UK public under the specified criteria.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796430613.961019
+  },
+  "8fb622cf94b9b04573c67e8e9bf3f498": {
+    "is_relevant": false,
+    "reasoning": "This is a human interest story about a lottery win, which constitutes fluff/lifestyle news rather than hard news of national political or economic significance.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796430623.425782
   }
 }
