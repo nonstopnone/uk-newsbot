@@ -39598,5 +39598,33 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1796430623.425782
+  },
+  "ffaffa84232827147ea21c36920cf088": {
+    "is_relevant": true,
+    "reasoning": "This is a significant event involving major UK sporting clubs and public order/police involvement at a high-profile location.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1796492432.333033
+  },
+  "26498c934dfae61866fde4ee1fef8c72": {
+    "is_relevant": true,
+    "reasoning": "This is a significant crime incident involving an explosive device in Northern Ireland being investigated as a sectarian hate crime by the PSNI.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796492446.334014
+  },
+  "69398c78c4ae3a01b9bbd2cb01078972": {
+    "is_relevant": true,
+    "reasoning": "This is a significant event concerning an illegal channel crossing and a death at the UK border, which falls under immigration and security policy.",
+    "flair": "Immigration",
+    "provider": "Gemini",
+    "timestamp": 1796492458.547172
+  },
+  "3df719f90b0ef0d1b9a280bf0f11ccd6": {
+    "is_relevant": true,
+    "reasoning": "The article reports on a significant public warning from the head of MI6 regarding national security, foreign threats, and global stability, which directly pertains to UK national interest.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1796492465.817359
   }
 }
