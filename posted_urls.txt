@@ -1,5 +1,3 @@
-2026-11-29T11:22:51.604337+00:00|https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo|november to end with heavy rain but drought continues into winter for many|e08f02c73ef18bd00421869477c41040
-2026-11-29T11:22:54.035101+00:00|https://www.bbc.co.uk/news/articles/crp3evzxy71lo|huw edwards says he sometimes regrets pleading guilty to making indecent images of children|7dc390f5d4fa9d8e93d6f91a2ba82156
 2026-11-29T19:55:40.998286+00:00|https://www.telegraph.co.uk/formula-1/2026/11/29/qatar-grand-prix-2026-live-latest-updates-russell-result|antonelli wins qatar grand prix as luckless russell suffers more misery|2446775d9697f8f1949a73c1e86ca4eb
 2026-11-29T19:55:43.410318+00:00|https://www.telegraph.co.uk/football/2026/11/29/everton-vs-liverpool-live-score-latest-premier-league-derby|liverpool title dark horses not on evidence of merseyside derby draw|8a316b19341b9ce138e67a0bded16980
 2026-11-29T19:55:45.984939+00:00|https://www.bbc.co.uk/news/articles/cw7v21gpmer4o|man charged with 16yearold girls murder|a27bbbf76bf7409da3cbaf41ce85f460
@@ -42,3 +40,7 @@
 2026-12-06T05:21:17.862249+00:00|https://www.bbc.co.uk/news/articles/c52e81ydp3e0o|dozens of areas in england could face tax rises as new parish councils surge|cef704c24cd6d50539927656233b43db
 2026-12-06T05:21:20.169520+00:00|https://www.bbc.co.uk/news/articles/ck987pe8y623o|the battle to boost childrens speaking skills in the age of screens|6f3bbeb819a61bd76ed59d624a1e7852
 2026-12-06T05:21:22.478867+00:00|https://news.sky.com/story/bbc-boss-says-funding-question-is-moment-of-genuine-jeopardy-as-backlash-grows-over-potential-licence-fee-expansion-13620639|bbc boss warns of moment of genuine jeopardy as backlash grows over potential netflix tax|19fbacc855b731cf3c0b172f0ca89468
+2026-12-06T15:03:18.113495+00:00|https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o|criticism grows of potential bbc funding proposal as licence fee decision looms|aef865ef4c119d249a9500ec1b15c3f1
+2026-12-06T15:03:20.535329+00:00|https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o|business secretary warns against laws to slow ai development|bd05228fd73972e7565cdd61cbb5de0e
+2026-12-06T15:03:23.035681+00:00|https://news.sky.com/story/more-than-800-migrants-crossed-channel-on-small-boats-on-saturday-a-record-high-this-year-13620720|two arrested over channel death of 11yearold girl as saturday sees more than 800 arrivals on small boats|83d04864ab56d6b4655934f1838853f7
+2026-12-06T15:03:25.531158+00:00|https://news.sky.com/story/specific-aspect-of-lucy-letby-convictions-being-investigated-by-met-police-13620718|specific aspect of lucy letby convictions being investigated by met police|bd09db5e9254d4db6d0368cbffbc3a19

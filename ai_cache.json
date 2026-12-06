@@ -39682,5 +39682,68 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1796534477.323473
+  },
+  "22f4964e275cf8d5864fcee191d1e06b": {
+    "is_relevant": false,
+    "reasoning": "This is a minor traffic incident involving a vehicle strike on a bridge; despite the mention of national infrastructure data, it constitutes local interest fluff rather than significant hard news for a national subreddit.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796569317.050943
+  },
+  "453f165bdf3b687cddf3c914b5e2628e": {
+    "is_relevant": true,
+    "reasoning": "This is a significant legal development regarding a high-profile criminal case and a review of police investigation procedures.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796569326.903604
+  },
+  "1d6887d261433d297af8ca91fce1c65b": {
+    "is_relevant": true,
+    "reasoning": "This is a significant, breaking news event regarding a fatality during a Channel crossing and ongoing police investigation involving suspects in custody, which falls squarely under UK immigration and crime policy.",
+    "flair": "Immigration",
+    "provider": "Gemini",
+    "timestamp": 1796569337.507477
+  },
+  "601f2ee3f905c9880fedb46c57cac0d3": {
+    "is_relevant": true,
+    "reasoning": "The article concerns potential conflicts of interest regarding the Prime Minister and government transparency in relation to a high-profile legal dispute involving Manchester City, which is a matter of UK political accountability.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1796569348.173911
+  },
+  "84cdf4a4a20b1e84a0a391bfac009453": {
+    "is_relevant": true,
+    "reasoning": "This is a serious criminal incident involving an explosive device in Northern Ireland, which is a matter of public safety and UK law enforcement.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796569358.390889
+  },
+  "83d04864ab56d6b4655934f1838853f7": {
+    "is_relevant": true,
+    "reasoning": "The article covers a significant event regarding UK border security and immigration policy, which is highly relevant to the subreddit.",
+    "flair": "Immigration",
+    "provider": "Gemini",
+    "timestamp": 1796569367.380718
+  },
+  "bd09db5e9254d4db6d0368cbffbc3a19": {
+    "is_relevant": true,
+    "reasoning": "This concerns an ongoing police investigation into a major criminal case that is of significant public interest in the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796569376.874091
+  },
+  "0d272d6d504584870f885d3cc086a29d": {
+    "is_relevant": false,
+    "reasoning": "This is a human interest story focusing on a charity launch rather than hard news concerning UK public policy, national security, or significant economic or political developments.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796569387.128646
+  },
+  "b4020a0e4f31c61f757d1761b3958152": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest story regarding an individual's personal accident abroad; it does not constitute hard news or a significant event impacting the UK national interest.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796569397.444765
   }
 }
