@@ -39745,5 +39745,33 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1796569397.444765
+  },
+  "2befadd25b9ae535fa0457099ef41f63": {
+    "is_relevant": true,
+    "reasoning": "This is a significant news story involving the potential financial misconduct of a major English football club and its implications for UK political figures, meeting the threshold for notable UK news.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1796596505.553225
+  },
+  "cadbb01f985b4f6387c5748685f69b37": {
+    "is_relevant": true,
+    "reasoning": "This is a significant local emergency response and death investigation involving UK police, which is highly relevant to a UK news audience.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796596515.408088
+  },
+  "e638e9de895a6e9c666ce4dc4384baa0": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest story regarding an individual's personal journey and accident abroad, which does not constitute hard UK news or have a material impact on the UK.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796596525.978383
+  },
+  "3d51a067087d2acdb9a8d62b2b2df56f": {
+    "is_relevant": true,
+    "reasoning": "This is a significant legal and financial scandal involving a major UK sporting institution that has widespread implications for the integrity of the Premier League and potential regulatory consequences.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1796596536.328231
   }
 }
