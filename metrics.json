@@ -1,8 +1,8 @@
 {
   "sources": {
     "Manual Submission": 4,
-    "BBC": 5658,
-    "Sky": 2854,
+    "BBC": 5660,
+    "Sky": 2855,
     "Telegraph": 1136,
     "Manual": 6,
     "BBC News US": 1299,
@@ -12,7 +12,7 @@
     "BBC-Business": 2
   },
   "categories": {
-    "Politics": 5537,
+    "Politics": 5540,
     "Crime & Legal": 2666,
     "Notable International": 39,
     "Economy": 347,

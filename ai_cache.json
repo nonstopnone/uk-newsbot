@@ -39640,5 +39640,47 @@
     "flair": "Immigration",
     "provider": "Gemini",
     "timestamp": 1796514206.500605
+  },
+  "a0e19688bda99a84cb960aaf764890be": {
+    "is_relevant": false,
+    "reasoning": "This is a local news incident occurring in Australia with no direct material impact on the UK or involvement of UK citizens mentioned.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796534426.562353
+  },
+  "cef704c24cd6d50539927656233b43db": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on local government structure and its direct impact on household council tax bills for a wide number of residents in England.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1796534437.234585
+  },
+  "6f3bbeb819a61bd76ed59d624a1e7852": {
+    "is_relevant": true,
+    "reasoning": "The article reports on a significant government policy change regarding the national curriculum and education standards in English schools.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1796534447.345314
+  },
+  "721d94ed332fbf0cc80dfe710dd56010": {
+    "is_relevant": true,
+    "reasoning": "The article covers a significant ongoing police investigation into a major legal case (Lucy Letby) and potential political misconduct involving a senior regional political figure (Andy Burnham).",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796534457.216754
+  },
+  "19fbacc855b731cf3c0b172f0ca89468": {
+    "is_relevant": true,
+    "reasoning": "The funding of the BBC and potential new levies on streaming services are matters of significant UK media policy, infrastructure, and economic concern.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1796534467.160611
+  },
+  "ce732c60043be0c6713a655e8eb6b591": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle/tech experiment feature article rather than hard news concerning UK politics, economy, or public interest.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796534477.323473
   }
 }
