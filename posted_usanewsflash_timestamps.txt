@@ -1,6 +1,3 @@
-2026-11-30T22:57:37.649104+00:00|https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss|Los Angeles braces for 'life-threatening' storms and flash floods|c9cfa4a5c0b7d4c3b01354440e47ee3b
-2026-11-30T22:57:43.199292+00:00|https://www.bbc.co.uk/news/videos/c539g7w8lmjno?at_medium=RSS&at_campaign=rss|Watch: Moment jack-knifed lorry crashes into SUV in Colorado|ac8885ae4fbcd7dd7a68db3f919f9ad0
-2026-11-30T22:57:48.660020+00:00|https://www.bbc.co.uk/news/videos/cmz6qneqwll9o?at_medium=RSS&at_campaign=rss|Rihanna opens up about ‘terrifying’ home shooting|06b1f4b864dfc55a0f50b24855a891a6
 2026-12-01T11:37:53.250963+00:00|https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss|Nvidia's Huang faces national security questions from Congress over alleged China spy|f850cfd00d5328eb1a1663ab5de63d80
 2026-12-01T11:37:58.767495+00:00|https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss|US judge pauses planned firing squad execution of Fort Hood attacker|0d2b1d100788f770b6ccc12582f223aa
 2026-12-02T09:30:39.589869+00:00|https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss|From Omaha to ukuleles: What set Buffett apart from super-rich|8a47839cc0e1c1d73deddb1a05863b84
@@ -18,3 +15,7 @@
 2026-12-06T19:07:16.860976+00:00|https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss|Democratic Senate leader Chuck Schumer will not seek re-election in 2028|e07d0bd9ae289d687b992ffe1d2b57f6
 2026-12-06T19:07:22.466762+00:00|https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss|New Yorkers march to honour immigrant chef killed in subway attack|6ec256e3a0d2dbf46fd36faa97242a01
 2026-12-07T01:10:22.187125+00:00|https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss|Watch: Destruction as tornadoes hit southern US states|d4f96f41d3d77a9f9093225154652eac
+2026-12-07T23:23:54.926199+00:00|https://news.sky.com/story/boy-17-indicted-over-killing-of-chinese-chef-after-thousands-strong-protest-and-donald-trumps-offer-to-nyc-13621360|Boy, 17, indicted over killing of Chinese chef after thousands-strong protest and Trump's offer to NYC|7b01bff6b32333d2baff5be4c277c6e2
+2026-12-07T23:24:00.807146+00:00|https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss|White House uses $300m in settlement funds for Trump's DC projects|5798ce94973b0a697ab94d298757a6b1
+2026-12-07T23:24:06.496929+00:00|https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss|Nasa publishes first images of the Universe from new space telescope|4d3f7ec3dde9d50f8f6dd5b4d319712f
+2026-12-07T23:24:12.436109+00:00|https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss|Two Major League Baseball pitchers convicted in six-figure gambling scheme|0ce6f13dadfe4b5488b976a2c0455382
