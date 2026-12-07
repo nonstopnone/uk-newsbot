@@ -39773,5 +39773,12 @@
     "flair": "Sport",
     "provider": "Gemini",
     "timestamp": 1796596536.328231
+  },
+  "b7509fdf707e495d1b672f012b437b90": {
+    "is_relevant": true,
+    "reasoning": "Major political shifts in a key international ally are of significant UK interest and fall under Notable International News.",
+    "flair": "Notable International News🌍",
+    "provider": "Gemini",
+    "timestamp": 1796615853.235623
   }
 }
