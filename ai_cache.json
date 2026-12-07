@@ -39780,5 +39780,12 @@
     "flair": "Notable International News🌍",
     "provider": "Gemini",
     "timestamp": 1796615853.235623
+  },
+  "6f925e0577b0150e008437a5eb6e21a2": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle/entertainment profile piece about a music artist and does not constitute hard news or a significant event of national importance.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796654655.309711
   }
 }
