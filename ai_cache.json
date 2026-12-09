@@ -39857,5 +39857,26 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1796780289.875455
+  },
+  "6694e5442d228ad210d0ffa5a5ed1a91": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report concerning criminal charges related to an illegal Channel crossing and the death of a child in UK search and rescue waters, which is a major matter of UK public interest and national policy.",
+    "flair": "Immigration",
+    "provider": "Gemini",
+    "timestamp": 1796825126.810985
+  },
+  "1d4245bc064a6e789b5dd5648d63e482": {
+    "is_relevant": true,
+    "reasoning": "This is a significant update regarding a prominent British athlete's return to professional tennis competition.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1796825143.529625
+  },
+  "22d5b8d694594d1c42952bfe45ee8c82": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on a child homicide and systemic failures in UK safeguarding and mental health services, which is a matter of serious public interest and legal concern.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796825156.271917
   }
 }
