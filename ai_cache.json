@@ -39787,5 +39787,75 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1796654655.309711
+  },
+  "5647e7cc01f384179605f62cda8808d2": {
+    "is_relevant": true,
+    "reasoning": "This report concerns major national infrastructure and environmental safety standards, which are of significant public interest in the UK.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1796780206.897498
+  },
+  "0310f7a0da7af6cb2b7ee4682e044bb3": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on UK administrative policy and the financial impact on local government services, which is of direct relevance to domestic governance.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1796780213.988722
+  },
+  "0757298a0f1644beded716d1a6f6fda5": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report from a national spending watchdog regarding the financial stability of the UK higher education sector, which is a major area of public interest and government oversight.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1796780223.484251
+  },
+  "082ea120b60e99469088bdcc0969f603": {
+    "is_relevant": false,
+    "reasoning": "This is a regulatory ruling by the ASA regarding social media advertising practices rather than hard news impacting UK politics, economy, or national infrastructure. It falls into the category of consumer/lifestyle regulation rather than significant national news.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796780233.611144
+  },
+  "e0043ab25d42e0127e9012f9de1c651e": {
+    "is_relevant": true,
+    "reasoning": "The article discusses significant potential changes to the BBC's funding model and tax implications for all UK households, which is a matter of major UK political and economic importance.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1796780242.875194
+  },
+  "f39b68ca7e0fcbd489d5663f79a6760f": {
+    "is_relevant": true,
+    "reasoning": "This article concerns a government-funded benefit payment affecting millions of UK citizens, which falls under UK social policy and economic welfare.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1796780253.034112
+  },
+  "fd7d8fdf25291a65f63fb1d00c08e4b1": {
+    "is_relevant": true,
+    "reasoning": "This concerns the transparency and conduct of a prominent UK political figure and mayor regarding his interactions with a major institution, involving Downing Street's oversight.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1796780261.453328
+  },
+  "d438832cfe0981e91660a9dbe59899c7": {
+    "is_relevant": false,
+    "reasoning": "The article is a sports match report regarding football, which falls under the category of sports previews/reports and is excluded by the subreddit's remit of hard news.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796780269.62462
+  },
+  "049427952b124ef63957454412a1e8e8": {
+    "is_relevant": false,
+    "reasoning": "This is a sports analysis/opinion piece focused on football match performance, which falls under the excluded 'sports previews/opinion' category.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796780280.599355
+  },
+  "eec4a3e1e91adfb3f3c0185b772fdc0d": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest story concerning a celebrity's personal health and medical recovery, which does not constitute hard news relevant to UK governance, economy, or major public policy.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796780289.875455
   }
 }
