@@ -39941,5 +39941,54 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1796880399.953829
+  },
+  "d7bee9509fcb32538e581684e51a182c": {
+    "is_relevant": false,
+    "reasoning": "This is a seasonal lifestyle and puzzle feature rather than hard news concerning UK politics, crime, economy, or national security.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796939281.32725
+  },
+  "adf787f4dbfdecd1f09212dca3da68be": {
+    "is_relevant": true,
+    "reasoning": "The Turner Prize is a major annual cultural event in the UK, and this story marks a significant, precedent-setting development for the award.",
+    "flair": "Culture",
+    "provider": "Gemini",
+    "timestamp": 1796939290.571885
+  },
+  "2ea1b292e28b46d302b6a417c11a4754": {
+    "is_relevant": true,
+    "reasoning": "The article discusses significant changes to UK immigration visa rules and government policy regarding the hiring of foreign workers in critical sectors.",
+    "flair": "Immigration",
+    "provider": "Gemini",
+    "timestamp": 1796939300.884494
+  },
+  "d7a43d415aeb7849718d5b0f1aa261ce": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report regarding the NHS, which is a core topic for a UK news subreddit.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1796939310.222066
+  },
+  "7836804ef32f9f4d65e68853cb39bef7": {
+    "is_relevant": true,
+    "reasoning": "This concerns the restoration of the Palace of Westminster, a matter of major UK political and infrastructure significance involving significant public expenditure.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1796939321.623086
+  },
+  "f0e842b24887f01d718b340a0f191ef8": {
+    "is_relevant": true,
+    "reasoning": "The article concerns a government campaign regarding national resilience and emergency preparedness, involving statements from high-level UK political figures.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1796939333.085604
+  },
+  "888f6f3fdfc237b89b17cd48104e0bfc": {
+    "is_relevant": true,
+    "reasoning": "This is a significant crime report involving multiple arrests and a major investigation by Police Scotland into systemic sexual violence.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796939342.643757
   }
 }
