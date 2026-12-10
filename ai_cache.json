@@ -39878,5 +39878,68 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1796825156.271917
+  },
+  "9be2570a6951edc3ec2a6f18f13e3b9f": {
+    "is_relevant": true,
+    "reasoning": "The article covers significant social issues regarding homelessness in the UK and active policy debates involving the Prime Minister, which are core political and social concerns for the British public.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1796880303.710715
+  },
+  "d54739ddf978b22d0057c9e7a1676ad8": {
+    "is_relevant": true,
+    "reasoning": "This report concerns a security threat involving viable explosive devices across multiple UK regions, representing a significant matter of national security and police investigation.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1796880314.320734
+  },
+  "c3bbd319d8a0560e165aa84d2ffad1ee": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle/entertainment piece about puzzles rather than substantive news regarding GCHQ's intelligence or security operations.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796880326.664256
+  },
+  "d4f99110afa067f7b833eaf28feb8547": {
+    "is_relevant": false,
+    "reasoning": "This is a recurring seasonal human-interest story regarding a GCHQ puzzle challenge. It does not constitute hard news, politics, or a matter of material national importance.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796880339.260122
+  },
+  "b69257062bc621b897ef67b3567c2940": {
+    "is_relevant": false,
+    "reasoning": "This is a consumer interest/lifestyle story about personal health and shopping habits, which falls under fluff and advice rather than hard news of national significance.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796880350.600359
+  },
+  "98d4e5febe50c72ad90f1e1a7465c931": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle and health-focused feature piece about gym policies rather than hard news concerning UK politics, the economy, or significant public interest events.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796880361.568657
+  },
+  "a96a8b5e266a9c1898620001f6987e71": {
+    "is_relevant": true,
+    "reasoning": "This is a significant security incident involving a major UK political party and the potential exposure of citizens' personal data, meeting the criteria for UK politics and security.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1796880373.211848
+  },
+  "2c8f19b519e7392e8c983500cb5c121c": {
+    "is_relevant": false,
+    "reasoning": "This is a consumer affairs/investigative report regarding a reality TV personality's private business venture. It does not constitute hard news of national political, economic, or legal significance required for r/BreakingUKNews.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796880390.520904
+  },
+  "aa8958cbe232cefa318952550f0d9f87": {
+    "is_relevant": false,
+    "reasoning": "This is a report on a football match, which falls under sports journalism rather than hard news. The subreddit rules exclude sports news.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1796880399.953829
   }
 }
