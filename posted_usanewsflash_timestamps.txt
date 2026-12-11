@@ -1,5 +1,3 @@
-2026-12-03T11:56:40.459122+00:00|https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss|US Supreme Court divided over bans on assault-style rifles used in many mass shootings|54105e391aec44f19b04003c28cc8c0b
-2026-12-03T11:56:45.882876+00:00|https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss|Heavyweight great Louis given posthumous pardon by Trump|11e83f26f9f448baed4abf82e084f7b6
 2026-12-04T07:40:19.629133+00:00|https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss|Jensen Huang says AI chips were smuggled into China in bruising Senate hearing|ddc41aa19c135cf9fe4fbbda432ea994
 2026-12-04T07:40:25.357398+00:00|https://news.sky.com/story/jensen-huangs-capitol-hill-roasting-13619791|Jensen Huang's Capitol Hill roasting|07269bb7cad7d778618cd20840741795
 2026-12-04T16:27:37.296466+00:00|https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss|Surprise 6,000 fall in US jobs in November ahead of Fed rate decision|2bc8282286b68372efc12ffb54b1f421
@@ -20,3 +18,6 @@
 2026-12-08T20:46:00.331019+00:00|https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss|Batman and Daredevil comic book author Frank Miller dies at 69|64624d03ae535bdf356ea193a7ee7f0c
 2026-12-09T05:09:39.753945+00:00|https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo?at_medium=RSS&at_campaign=rss|CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds|fadb4e882f9d3ac79df8faaf22ea63f5
 2026-12-09T18:54:04.225807+00:00|https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss|Fed expected to raise rates as Trump demands a cut - here's what it means|52477c645c75fd167af441d7f80dd0ae
+2026-12-11T01:19:42.638895+00:00|https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss|Don McLean, singer of American Pie, dies at 81|45a92e5156c699d733186a5f750ece28
+2026-12-11T01:19:48.320535+00:00|https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss|Looking back at the career of American Pie singer Don McLean|cf1aa9b0b4b17dcb0cf4c242fc2a23ee
+2026-12-11T01:19:54.009685+00:00|https://www.bbc.co.uk/news/articles/c6lymen0034zo?at_medium=RSS&at_campaign=rss|Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images|704a10ab3660d4db3197e9784e84d56c
