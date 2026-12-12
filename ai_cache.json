@@ -39990,5 +39990,33 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1796939342.643757
+  },
+  "d6c739ab2a1c4f28147444be5caf2666": {
+    "is_relevant": true,
+    "reasoning": "The article discusses a controversy involving a high-profile UK politician (the Mayor of Greater Manchester) and allegations regarding transparency and his interactions with a football club, which is a matter of UK political interest.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797051466.590571
+  },
+  "cc755e5cfdd31e7f80dc89ce829018d1": {
+    "is_relevant": true,
+    "reasoning": "The article details a formal call to action from a House of Commons Select Committee chair regarding public health risks and the regulation of the wellness industry, which constitutes significant UK political and public health news.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797051473.710602
+  },
+  "d53032743813531b4b38aade2b45c8ce": {
+    "is_relevant": true,
+    "reasoning": "This article concerns the ongoing legacy of The Troubles in Northern Ireland, a significant matter of UK legal, historical, and security importance.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797051483.157935
+  },
+  "1b22356d5786703fca0262a11d1826a3": {
+    "is_relevant": true,
+    "reasoning": "This is a significant policy change from the NHS that affects the standard of care for millions of patients in England.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1797051494.917878
   }
 }
