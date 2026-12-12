@@ -40018,5 +40018,12 @@
     "flair": "Breaking News",
     "provider": "Gemini",
     "timestamp": 1797051494.917878
+  },
+  "65154b681ee1bdbc7097a5c503a7a744": {
+    "is_relevant": true,
+    "reasoning": "The future funding model of the BBC is a significant matter of UK public policy currently under review by the government, and this report directly concerns that political debate.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797107184.563126
   }
 }
