@@ -40025,5 +40025,12 @@
     "flair": "Politics",
     "provider": "Gemini",
     "timestamp": 1797107184.563126
+  },
+  "b1ad250d757e9cbdad835b1472dd1e12": {
+    "is_relevant": false,
+    "reasoning": "This article concerns a celebrity's personal attendance at an entertainment event and does not constitute hard news relevant to the UK's political, economic, or legal landscape.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797152292.460435
   }
 }
