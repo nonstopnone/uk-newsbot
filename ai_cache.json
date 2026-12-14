@@ -40074,5 +40074,61 @@
     "flair": "Sport",
     "provider": "Gemini",
     "timestamp": 1797208652.340321
+  },
+  "d9ba0fa61059253073a87a3d23edbb6c": {
+    "is_relevant": false,
+    "reasoning": "This is a celebrity obituary and funeral coverage, which falls under lifestyle/entertainment news rather than hard news of national political, economic, or legal significance.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797261014.765998
+  },
+  "937aba0eb0b49986fb32ddf77ca43dee": {
+    "is_relevant": true,
+    "reasoning": "This is a criminal legal matter involving a notable public figure and the application of UK counter-terrorism legislation at a major UK airport.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797261024.776983
+  },
+  "05b92fc123c8679cc412ff0f19423539": {
+    "is_relevant": true,
+    "reasoning": "This is a significant legal and sporting development involving the Premier League, which is a major component of the UK's cultural and economic landscape.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1797261033.656023
+  },
+  "dea2143a491c54a78bb833e326673376": {
+    "is_relevant": true,
+    "reasoning": "This is high-level security and geopolitical news involving the UK's Chief of the Defence Staff, warnings of direct threats to UK infrastructure, and recent government sanctions against Russia.",
+    "flair": "Notable International News🌍",
+    "provider": "Gemini",
+    "timestamp": 1797261043.495874
+  },
+  "65722412f1b16f1394d43b8d4d38b936": {
+    "is_relevant": false,
+    "reasoning": "The article concerns the funeral of a television personality, which falls under lifestyle/entertainment news rather than hard news as defined by the sub's criteria.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797261053.236006
+  },
+  "86b9e3a491cb3a5d5d4d22a88a3051ab": {
+    "is_relevant": false,
+    "reasoning": "This is a human interest story concerning a private citizen's personal medical recovery rather than a matter of significant national UK news or public interest.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797261062.049148
+  },
+  "e23b07021e8504a144e6da09524a79b0": {
+    "is_relevant": true,
+    "reasoning": "This is a significant safeguarding issue involving a major national sports governing body and an independent review of historical abuse cases, which is a matter of serious public interest in the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797261072.653951
+  },
+  "78f9056de485e67b822c14b0513e9a54": {
+    "is_relevant": true,
+    "reasoning": "The article concerns a police investigation and potential charges under UK anti-terror legislation, which falls under crime and legal proceedings.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797261085.894275
   }
 }
