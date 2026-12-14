@@ -40032,5 +40032,47 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1797152292.460435
+  },
+  "7c9741f0658313027938c0b5e6cd11f1": {
+    "is_relevant": true,
+    "reasoning": "The article discusses declassified British intelligence regarding direct security threats to the UK and its NATO allies, which constitutes significant international news that materially affects the UK.",
+    "flair": "Notable International News🌍",
+    "provider": "Gemini",
+    "timestamp": 1797208602.565397
+  },
+  "47b1fd447b25b8377c677993e54a20ff": {
+    "is_relevant": true,
+    "reasoning": "The article discusses significant public policy reform regarding the funding model of the BBC, which is a major UK public institution and a matter of ongoing political and economic debate.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797208611.452106
+  },
+  "1e2884653edf26ce578ba5f56b9755a9": {
+    "is_relevant": true,
+    "reasoning": "This is a report on the financial viability of a significant cultural institution in Wales, involving public funding and cultural policy, which falls under UK-relevant news.",
+    "flair": "Culture",
+    "provider": "Gemini",
+    "timestamp": 1797208622.811498
+  },
+  "697b8f66c69374db2489d76d55bb640e": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a major UK professional football team's performance in the Premier League, which qualifies as UK sport news.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1797208630.782235
+  },
+  "7569540e98f2ac4dd9669abc1e83be0c": {
+    "is_relevant": true,
+    "reasoning": "This concerns the Prime Minister's conduct and transparency regarding his past professional dealings, which is a significant matter of UK political accountability.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797208641.377069
+  },
+  "857f40b8d396597d7c6a250af3eb8443": {
+    "is_relevant": true,
+    "reasoning": "The article reports on a major annual UK national sports awards event and the national recognition of a high-profile UK sporting figure.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1797208652.340321
   }
 }
