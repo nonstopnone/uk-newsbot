@@ -40130,5 +40130,61 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1797261085.894275
+  },
+  "518e01a6354d03c974b893ef9dca8d5c": {
+    "is_relevant": true,
+    "reasoning": "This is a significant criminal case involving a murder conviction in a UK court, which falls under the Crime & Legal category.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797337448.917929
+  },
+  "b191aec624e1c8e442d1015ad6d4882e": {
+    "is_relevant": true,
+    "reasoning": "This is a significant financial news story concerning a major FCA policy shift affecting millions of UK consumers and the automotive finance industry.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1797337457.559991
+  },
+  "cf10d7d3e715c65917bfc56b57b776e4": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle/media industry appointment announcement regarding a radio programme, which does not constitute hard news or a significant impact on UK public life.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797337471.754559
+  },
+  "1aa8be8ca2dcedb7693ef29ba5787950": {
+    "is_relevant": true,
+    "reasoning": "This is a significant consumer and financial news story affecting millions of UK drivers and involving the regulatory action of the Financial Conduct Authority.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1797337479.542279
+  },
+  "0efab4a7600e64abc5746b0bc6b3cff1": {
+    "is_relevant": true,
+    "reasoning": "This is a serious criminal investigation regarding a suspected murder in the UK, which falls under the Crime & Legal category.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797337488.393412
+  },
+  "2d89505149305526875a6aec367670c7": {
+    "is_relevant": false,
+    "reasoning": "This is a promotional advertisement for a commercial money transfer service, not a hard news article.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797337497.831689
+  },
+  "b6f2eeedfbd7dd3755a9bec25aa02ff1": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a serious criminal investigation and homicide charge involving the Metropolitan Police in London.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797337507.645963
+  },
+  "04fe668e9cd974bf735cdab929595cb8": {
+    "is_relevant": true,
+    "reasoning": "This is a significant update regarding the Equality and Human Rights Commission's regulatory action toward a UK political party, which falls under UK politics and legal oversight.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797337517.629406
   }
 }
