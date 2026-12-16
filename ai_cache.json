@@ -40193,5 +40193,61 @@
     "flair": "Politics",
     "provider": "Gemini",
     "timestamp": 1797401847.018519
+  },
+  "69a1dcd89935cd9565e301192146a91e": {
+    "is_relevant": true,
+    "reasoning": "The article reports on a criminal conviction of a former UK Member of Parliament, which is a matter of significant public interest and legal importance.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797443070.93724
+  },
+  "aaedf9b41096701de2e3e4e2aa35629c": {
+    "is_relevant": true,
+    "reasoning": "This is a significant UK crime and national security matter involving a terror plot and sentencing at the Old Bailey.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797443079.394447
+  },
+  "d1df99a166f7efecd87865be0cfc7086": {
+    "is_relevant": true,
+    "reasoning": "This is a significant UK legal outcome involving a high-profile figure, falling squarely under crime and legal reporting.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797443088.45749
+  },
+  "2d4e8f2ed20324d5244d42a912a13dc9": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle/arts-focused human interest story and does not constitute hard news regarding politics, economy, or major public interest.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797443097.995532
+  },
+  "856372b8249cec5406ef2188cae1a905": {
+    "is_relevant": true,
+    "reasoning": "This article discusses significant changes to national housing policy and property law proposed by the government, which directly impacts the UK housing market.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797443107.698441
+  },
+  "a94ff0124fcc140c7d98aeb830e7dad1": {
+    "is_relevant": true,
+    "reasoning": "This story concerns a significant issue regarding UK homelessness policy and involves direct intervention from the UK government, making it relevant to domestic social policy.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797443117.233064
+  },
+  "aa4baf1a641a235554bac47652bc0ee3": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report concerning systemic failure and patient safety within the NHS, directly involving the Scottish Parliament and devolved healthcare governance.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797443127.255227
+  },
+  "e70b21e6a41d60f598d641d7c4c95ae9": {
+    "is_relevant": true,
+    "reasoning": "This is a significant infrastructure and economic development story involving a major UK institution with substantial local community and financial impact.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1797443136.783514
   }
 }
