@@ -40186,5 +40186,12 @@
     "flair": "Politics",
     "provider": "Gemini",
     "timestamp": 1797337517.629406
+  },
+  "51ead766805668d5d5b665f44af3358d": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report from a parliamentary committee regarding national security and the vulnerability of UK critical infrastructure, which directly affects the UK population.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797401847.018519
   }
 }
