@@ -34,3 +34,8 @@
 2026-12-17T11:25:57.184835+00:00|https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo|poundland rescued in lastminute deal that will save more than 10000 jobs|e435ee3ef9194217fdb22f3d721cd710
 2026-12-17T11:25:59.695913+00:00|https://www.telegraph.co.uk/global-health/science-and-disease/pj21-covid-strain-variant-symptoms-uk-outbreak-treatment|what is the pj21 covid strain symptoms and what to know as the variant hits the uk|e6c55e4c93c856a8d4b059a23f01d12b
 2026-12-17T11:26:02.097026+00:00|https://news.sky.com/story/operations-could-be-cancelled-due-to-critically-low-blood-stocks-health-chiefs-warn-13624681|nhs facing critically low blood stocks|79273ba0b7ab40d7d960b6c62f7d4026
+2026-12-17T17:32:47.183083+00:00|https://www.bbc.co.uk/news/articles/c6gree49gg9ro|counterterror police investigate email threats to mosques and islamic schools|fd99d3fe26d50d1803a67f859a7392ee
+2026-12-17T17:32:49.798306+00:00|https://www.bbc.co.uk/news/articles/cmpqrrnwv2gzo|jail and health board fined £460000 over prisoner covid death|f05b5261fa2bdb7b4509ba899ce0f713
+2026-12-17T17:32:52.269063+00:00|https://news.sky.com/story/two-iranian-spies-who-targeted-journalists-in-uk-jailed-13610088|two iranian spies who targeted journalists in uk jailed|80598fc9ad3ab9cf0474fa29145dcfa7
+2026-12-17T17:32:54.878766+00:00|https://www.telegraph.co.uk/business/2026/12/17/uk-interest-rates-bank-of-england-pound-ftse-100-markets|bank of england keeps interest rates on hold|6dbb4faca93f785d34d83d3789fd17c9
+2026-12-17T17:32:57.391928+00:00|https://news.sky.com/story/23-police-officers-under-investigation-over-london-underground-stop-and-search-operation-13624873|23 police officers under investigation over london underground stop and search operation|91185beaec3812e516d20a2d68224e76

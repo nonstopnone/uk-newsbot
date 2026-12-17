@@ -40361,5 +40361,68 @@
     "flair": "Economy",
     "provider": "Gemini",
     "timestamp": 1797506754.100074
+  },
+  "fd99d3fe26d50d1803a67f859a7392ee": {
+    "is_relevant": true,
+    "reasoning": "This is a significant security matter involving counter-terror police and potential threats to multiple UK community sites, warranting public awareness.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1797528682.355472
+  },
+  "80598fc9ad3ab9cf0474fa29145dcfa7": {
+    "is_relevant": true,
+    "reasoning": "This is a significant national security and legal matter involving the sentencing of foreign agents operating within the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797528694.842994
+  },
+  "540e1994df849d5cae48568e9a45a6c0": {
+    "is_relevant": true,
+    "reasoning": "This is a significant criminal case involving a former detective being jailed for serious offences, which is highly relevant to UK crime and legal reporting.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797528703.849903
+  },
+  "3881971eba061a3c8ecc8af839cdcff2": {
+    "is_relevant": true,
+    "reasoning": "This report concerns an active investigation into allegations of discriminatory policing and misconduct by the British Transport Police, a matter of significant public interest and legal concern.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797528713.818315
+  },
+  "6770c73676c239428c2780809b30dfcc": {
+    "is_relevant": true,
+    "reasoning": "The passing of a seminal figure in the British music industry who shaped the UK's cultural landscape is a significant item of national interest.",
+    "flair": "Culture",
+    "provider": "Gemini",
+    "timestamp": 1797528724.908599
+  },
+  "46e6cb3ce581071861d5c17b15150bba": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on a large-scale environmental crime involving police investigation and council enforcement in a UK jurisdiction.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797528737.199286
+  },
+  "46cd6054cadaa80e115ac90a764c48cc": {
+    "is_relevant": false,
+    "reasoning": "This article concerns competitive esports, which falls under lifestyle or sports entertainment rather than the core hard news categories (politics, economy, crime, etc.) required for this subreddit.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797528747.548963
+  },
+  "91185beaec3812e516d20a2d68224e76": {
+    "is_relevant": true,
+    "reasoning": "This report concerns a significant ongoing investigation by a police watchdog into the conduct of officers in London, which is a matter of clear public interest regarding law enforcement practices.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797528756.583136
+  },
+  "3bea53c7ea15ab98bd32c48a655b9008": {
+    "is_relevant": true,
+    "reasoning": "This is a significant criminal case resulting in a murder conviction and life sentence at a UK court.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797528766.468488
   }
 }
