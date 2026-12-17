@@ -40305,5 +40305,61 @@
     "flair": "Economy",
     "provider": "Gemini",
     "timestamp": 1797481016.007993
+  },
+  "074723ab032716113b7086c9c7c8899b": {
+    "is_relevant": true,
+    "reasoning": "This is a significant UK legal case involving criminal charges and court proceedings at the Old Bailey regarding a high-profile fatal incident.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797506679.234443
+  },
+  "e435ee3ef9194217fdb22f3d721cd710": {
+    "is_relevant": true,
+    "reasoning": "This is significant economic news concerning the rescue of a major national retailer and the preservation of over 10,000 UK jobs, which directly impacts the UK economy and employment landscape.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1797506688.183709
+  },
+  "f6df2afbb93e7891e3cc6e55a4dca3fd": {
+    "is_relevant": false,
+    "reasoning": "This is a local planning and commercial revenue story regarding a stadium, which constitutes lifestyle or minor business news rather than significant UK-wide hard news.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797506697.760742
+  },
+  "7211257e9bd97f7aa4a19927a181a636": {
+    "is_relevant": true,
+    "reasoning": "This is a significant story regarding the funding of a major national institution and involves direct government policy and political debate.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797506706.870585
+  },
+  "0009cddf0bbbbcb5ec8c4a4fd23fb46d": {
+    "is_relevant": false,
+    "reasoning": "This is a human interest feature story regarding a charity shop donation and does not constitute hard news or a significant event of national importance.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797506725.740851
+  },
+  "1c1917d0f9c4e9bc3d81c7f81ed132e9": {
+    "is_relevant": true,
+    "reasoning": "This report from the Law Commission concerns a significant proposed reform to UK legal policy and compensation standards for victims of wrongful conviction, which is a matter of clear public interest.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797506734.577355
+  },
+  "3351f011305eb2a003491751f80655aa": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest/lifestyle piece regarding a viral social media story and does not constitute hard news or a matter of significant public interest.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797506743.308594
+  },
+  "79273ba0b7ab40d7d960b6c62f7d4026": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on the NHS affecting public health infrastructure and patient care, which is highly relevant to a UK audience.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1797506754.100074
   }
 }
