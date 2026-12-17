@@ -40284,5 +40284,26 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1797464619.387337
+  },
+  "2209adb0f7ac386a0f23b3bff5299509": {
+    "is_relevant": true,
+    "reasoning": "Climate records tracked by the Met Office are significant national news concerning the UK environment and public infrastructure.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1797480994.306271
+  },
+  "d131b60e6e64375aa770631c78f55e16": {
+    "is_relevant": true,
+    "reasoning": "This is a significant health crisis impacting the NHS and patient care, which falls directly under the remit of essential UK public service news.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1797481004.670126
+  },
+  "59a2140c503b5518071c4e4f3d3d343a": {
+    "is_relevant": true,
+    "reasoning": "This is a significant economic story regarding the cost of living crisis, which directly impacts the vast majority of the UK population.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1797481016.007993
   }
 }

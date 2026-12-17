@@ -29,3 +29,7 @@
 2026-12-16T23:43:42.673027+00:00|https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o|burnham to unveil 10year plan to put power back into peoples hands|0c80cc747a6ab3c20dfd108cc8b7ef2b
 2026-12-16T23:43:45.251888+00:00|https://news.sky.com/story/pm-strikes-agreement-with-kazakh-and-uzbek-companies-worth-up-to-65bn-13624606|pm strikes agreement to list kazakh and uzbek firms worth up to £65bn on uk stock market|9bf411780559f66ad93d4d659d98ff2f
 2026-12-16T23:43:47.736733+00:00|https://www.bbc.co.uk/news/articles/cq782p35yp4ko|new bbc licence fee plan for every household set out by culture secretary|466a68f8fc74fb7de7647805ef7b5e64
+2026-12-17T04:16:56.566771+00:00|https://news.sky.com/story/uk-weather-this-year-will-be-the-hottest-on-record-met-office-says-13624659|this year will be the uks hottest ever met office says|2209adb0f7ac386a0f23b3bff5299509
+2026-12-17T04:16:58.925382+00:00|https://www.bbc.co.uk/news/articles/ck8688q10nv7o|nhs warns critically low blood stocks could lead to surgery cancellations|d131b60e6e64375aa770631c78f55e16
+2026-12-17T04:17:01.404676+00:00|https://news.sky.com/story/nearly-half-of-uk-households-to-spend-a-tenth-of-income-on-energy-from-next-month-analysis-suggests-13624660|half of uk homes to spend 10 of income on energy next year|59a2140c503b5518071c4e4f3d3d343a
+2026-12-17T04:17:03.816591+00:00|https://www.bbc.co.uk/news/articles/cmvg269xzpppo|uk to have warmest year ever in 2026 met office says|177538121f765797c3f9929e753130f5
