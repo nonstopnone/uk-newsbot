@@ -40424,5 +40424,19 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1797528766.468488
+  },
+  "a351f9f14cc68e4d6e1ddaeda71b9cfd": {
+    "is_relevant": true,
+    "reasoning": "This is a report on proceedings at a UK Coroner's Court concerning a death and serious questions regarding professional standards within the medical field.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797543765.851234
+  },
+  "e76053dda3da815f83f3b1b59a8b26be": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest story concerning a local shop owner and art appreciation, which falls under lifestyle news rather than hard news or significant national affairs.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797543775.537852
   }
 }
