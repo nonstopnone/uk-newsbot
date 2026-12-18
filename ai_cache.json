@@ -40438,5 +40438,26 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1797543775.537852
+  },
+  "dbe5dad650b36e85f0d4f320a87f7228": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a criminal conviction at the Old Bailey regarding a murder case in London, which falls under UK crime and legal reporting.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797556164.990095
+  },
+  "1a23418f53d01d892dd01ea3b81c80fc": {
+    "is_relevant": true,
+    "reasoning": "This concerns an ongoing inquest involving a fatality in the UK, which falls under legal proceedings and public interest regarding professional conduct.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797556174.39471
+  },
+  "fb6cf7614f51948108b5043ac91a9257": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on a criminal sentencing involving illegal lending, possession of weapons, and exploitation of vulnerable people in the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797556184.665118
   }
 }
