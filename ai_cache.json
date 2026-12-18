@@ -40480,5 +40480,54 @@
     "flair": "Politics",
     "provider": "Gemini",
     "timestamp": 1797579565.076183
+  },
+  "9dbe362d539c3c8a48f082bee719b56b": {
+    "is_relevant": true,
+    "reasoning": "This is a significant criminal justice case from Northern Ireland involving serious public interest and scrutiny regarding the management of high-risk offenders.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797604637.593707
+  },
+  "9c4bd86d958b6838422b09a3043d4d99": {
+    "is_relevant": false,
+    "reasoning": "This is a human interest feature story about a viral archive clip and personal career update, not hard news regarding current UK politics, economy, or major public interest events.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797604650.039377
+  },
+  "fb412b7567cc3b84d810376da748cdce": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report regarding the systemic overcharging of taxpayer-funded public infrastructure, including schools and hospitals, by a construction cartel.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797604657.830026
+  },
+  "b2f2a97a40a3c44e92c0fce19f502304": {
+    "is_relevant": true,
+    "reasoning": "This is a significant national security case involving allegations of foreign espionage against UK government staff, falling under Crime & Legal and security matters.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797604668.008231
+  },
+  "6a1f4af81f16d29e5b643bcc89d7660b": {
+    "is_relevant": true,
+    "reasoning": "This is a significant update regarding UK criminal law and parental rights, which directly impacts the justice system and family law within the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797604677.88943
+  },
+  "a06953e8b4e3f96cea15fca8b9ba608d": {
+    "is_relevant": true,
+    "reasoning": "This is a report on official ONS retail sales data, which is a key indicator of the health of the UK economy.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1797604690.726471
+  },
+  "fc4a1a005fbf06198800bd0138b349cb": {
+    "is_relevant": false,
+    "reasoning": "This is a human interest story about a specific individual's medical procedure, which falls under lifestyle/personal news rather than hard news of national significance.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797604699.244049
   }
 }
