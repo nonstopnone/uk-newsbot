@@ -40459,5 +40459,26 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1797556184.665118
+  },
+  "66efb67442998e70f8459cf65add09bd": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest story regarding a broadcaster's retirement, which falls under lifestyle news rather than hard news or significant public interest.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797579544.288234
+  },
+  "500c7dd9311d624a68d1f95be2bc8c7c": {
+    "is_relevant": true,
+    "reasoning": "This is a significant safeguarding issue involving a national governing body and systemic failure regarding the protection of children in the UK, making it a matter of public interest.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797579553.59642
+  },
+  "0783217e445ed93540a0b5d98ef01e5d": {
+    "is_relevant": true,
+    "reasoning": "The article concerns the Prime Minister's policy agenda and government accountability, which is core UK political news.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797579565.076183
   }
 }
