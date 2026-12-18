@@ -40529,5 +40529,40 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1797604699.244049
+  },
+  "63744191346c1cdf02ec1cae0662e780": {
+    "is_relevant": true,
+    "reasoning": "This is a significant legal development involving a prominent British public figure within the UK Court of Protection.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797621959.558075
+  },
+  "b51853a74e60ffe812e4703c593a8698": {
+    "is_relevant": true,
+    "reasoning": "This is a report on the performance of the England national cricket team in an international test match, which constitutes major UK sport news.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1797621970.180935
+  },
+  "54527fc69cd843aa5e50b0ad7632f2dc": {
+    "is_relevant": true,
+    "reasoning": "This is a serious criminal case involving a school stabbing and subsequent sentencing at a UK Crown Court.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797621980.78225
+  },
+  "34ebb1f2f556decdba9d4510bcdbc1fd": {
+    "is_relevant": false,
+    "reasoning": "This is a German domestic political matter and does not directly affect the UK or fall under the criteria for significant international news with material UK impact.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797621991.436198
+  },
+  "0319054f4fd1453ec34e495979765f64": {
+    "is_relevant": true,
+    "reasoning": "This is a significant security incident involving explosive devices targeted at police and military installations within the UK.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1797622002.40667
   }
 }
