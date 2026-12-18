@@ -5,7 +5,7 @@
     "Sky": 2870,
     "Telegraph": 1147,
     "Manual": 6,
-    "BBC News US": 1331,
+    "BBC News US": 1334,
     "Sky News US": 267,
     "BBC-UK": 2,
     "BBC-Politics": 2,
@@ -13,17 +13,17 @@
   },
   "categories": {
     "Politics": 5581,
-    "Crime & Legal": 2694,
+    "Crime & Legal": 2696,
     "Notable International": 39,
     "Economy": 354,
     "Sport": 612,
     "Royals": 473,
     "Immigration": 65,
-    "Breaking News": 1008,
+    "Breaking News": 1009,
     "Culture": 123,
     "Environment": 139,
     "Entertainment": 82,
     "Sports": 98,
-    "Notable International News🌍": 73
+    "Notable International News\ud83c\udf0d": 73
   }
 }
