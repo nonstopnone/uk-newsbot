@@ -40564,5 +40564,12 @@
     "flair": "Breaking News",
     "provider": "Gemini",
     "timestamp": 1797622002.40667
+  },
+  "379582e8e18ee1cf1a5a56df178a77e2": {
+    "is_relevant": true,
+    "reasoning": "This report covers official government data regarding criminal convictions of foreign nationals in England and Wales, which is a matter of significant public interest and policy debate.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797635838.511755
   }
 }
