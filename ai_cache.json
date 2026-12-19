@@ -40676,5 +40676,26 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1797708552.142492
+  },
+  "69704825355ed873fa4719b33e6b6df1": {
+    "is_relevant": true,
+    "reasoning": "The King's Christmas message is a significant annual event of national interest in the UK.",
+    "flair": "Royals",
+    "provider": "Gemini",
+    "timestamp": 1797720165.819832
+  },
+  "2417e94b906e8a26376bee770c00304e": {
+    "is_relevant": false,
+    "reasoning": "This is a sports match report concerning a football game, which is categorized as fluff/lifestyle rather than hard news for this subreddit.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797720174.978111
+  },
+  "6be4f60aff69a9876f79e1de13d23653": {
+    "is_relevant": false,
+    "reasoning": "While this is a significant international news event, it lacks a direct or material impact on the UK to warrant inclusion in a dedicated breaking UK news feed.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797720184.337108
   }
 }
