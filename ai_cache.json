@@ -40648,5 +40648,33 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1797693589.814994
+  },
+  "3a6ac7b3c475d6d8eb3c9b53dfd3ee33": {
+    "is_relevant": false,
+    "reasoning": "This story concerns civil unrest within France and does not involve specific implications for the UK, failing to meet the criteria for significant international news that materially affects the UK.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797708523.060277
+  },
+  "4d7dd298e818f160e46f6712b0d666a2": {
+    "is_relevant": true,
+    "reasoning": "This is a report on the performance of the England national cricket team in a Test match, which falls under UK sport news.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1797708532.411486
+  },
+  "8393cc428c10a70f5cdf17720df35f88": {
+    "is_relevant": true,
+    "reasoning": "This is a significant, time-sensitive incident involving life-threatening injuries and the subsequent closure of a major public event, which is relevant to UK public safety.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1797708543.447115
+  },
+  "1f8d72a7982542487a764e5189f9d32f": {
+    "is_relevant": true,
+    "reasoning": "This is a significant local crime and safety incident involving a fatality and serious injury, which falls under UK police and legal reporting.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797708552.142492
   }
 }

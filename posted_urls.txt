@@ -52,3 +52,7 @@
 2026-12-19T15:19:50.432464+00:00|https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo|viable device was intended for local station police say|9901f7ed8443ddd2f1a9b19b4fd106c5
 2026-12-19T15:19:53.175855+00:00|https://www.bbc.co.uk/news/articles/c60747znxpkro|cambridge chancellor denies misconduct towards students after university investigation|b618ca13c66ac870d09f24fb08c9cae6
 2026-12-19T15:19:55.812085+00:00|https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580|burnham defends plans to abolish house of lords as rift with palace denied|b7038aebdacdcfcffbf44e8e1796481c
+2026-12-19T19:29:13.711236+00:00|https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo|three dead in overnight house fire in londonderry|07606c261d03669047dc690ff55c1ff0
+2026-12-19T19:29:16.129512+00:00|https://www.telegraph.co.uk/cricket/2026/12/19/south-africa-england-first-test-day-three-live-latest|ruthless root leaves south africa needing a miracle|4d7dd298e818f160e46f6712b0d666a2
+2026-12-19T19:29:18.484543+00:00|https://www.bbc.co.uk/news/articles/cq98x89164weo|glasgow carnival ride accident was like watching a car crash|8393cc428c10a70f5cdf17720df35f88
+2026-12-19T19:29:20.845444+00:00|https://www.telegraph.co.uk/football/2026/12/19/brentford-vs-newcastle-live-score-premier-league-updates|brilliant barnes sinks brentford and sends tuchel a message|103b3b4d05c1ee72042a0d48d4a53dc8
