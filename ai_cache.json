@@ -40571,5 +40571,33 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1797635838.511755
+  },
+  "e9c458d9669366820ca92db3c1128326": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on institutional failure, sexual abuse, and a legal sentencing involving a major UK religious institution (Church of England).",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797673740.249168
+  },
+  "3d43099edeed41ff72dc1a7c5075478d": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest fluff piece about a pet and does not constitute hard news or a topic of national significance.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797673748.75562
+  },
+  "5f2001de439dda0e2f58a1e0a35d8200": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on a coroner's inquest identifying failures in NHS service provision and GP care, which is a matter of clear public interest regarding UK healthcare standards.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797673759.499759
+  },
+  "154510ca780d0fcf65412fc27647bece": {
+    "is_relevant": true,
+    "reasoning": "The misconduct of a high-profile figure at a major UK institution like the University of Cambridge is a matter of significant public interest and institutional governance.",
+    "flair": "Culture",
+    "provider": "Gemini",
+    "timestamp": 1797673767.873637
   }
 }
