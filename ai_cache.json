@@ -40599,5 +40599,54 @@
     "flair": "Culture",
     "provider": "Gemini",
     "timestamp": 1797673767.873637
+  },
+  "9901f7ed8443ddd2f1a9b19b4fd106c5": {
+    "is_relevant": true,
+    "reasoning": "This is a significant security incident involving a viable explosive device targeting a police station in the UK (Northern Ireland), which constitutes hard news in the crime and security domain.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797693533.197308
+  },
+  "b618ca13c66ac870d09f24fb08c9cae6": {
+    "is_relevant": true,
+    "reasoning": "This is a significant news story involving a high-profile public figure, a prominent UK university, and investigations into allegations of professional misconduct.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1797693543.153763
+  },
+  "07606c261d03669047dc690ff55c1ff0": {
+    "is_relevant": true,
+    "reasoning": "This is a significant, time-sensitive emergency incident occurring within the United Kingdom involving multiple fatalities and an ongoing police investigation.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1797693551.387103
+  },
+  "e1d73ea9e982713f30cce8103015c749": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report regarding a serious incident involving public safety and emergency services in a major UK city.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1797693560.501075
+  },
+  "b7038aebdacdcfcffbf44e8e1796481c": {
+    "is_relevant": true,
+    "reasoning": "The article discusses major constitutional reform plans proposed by the Prime Minister regarding the House of Lords, which is core UK political news.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797693570.72387
+  },
+  "6d70785a8143f889d164d2ebf56e179b": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a significant public order incident at a major UK shopping centre involving police intervention and arrests, which falls under domestic crime and safety.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797693580.795258
+  },
+  "7e95afc186a5c301c684d2ff7b1c2235": {
+    "is_relevant": true,
+    "reasoning": "This is a significant legal development involving the Court of Protection and a high-profile public figure, falling under legal and public interest concerns regarding welfare and court intervention.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797693589.814994
   }
 }
