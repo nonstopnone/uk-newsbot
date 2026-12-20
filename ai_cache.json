@@ -40739,5 +40739,12 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1797775255.895068
+  },
+  "af7fe85cab8554b8722f1e1183eab4b9": {
+    "is_relevant": true,
+    "reasoning": "This is a report on the outcome of a major England international cricket match, which qualifies as UK sports news.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1797790399.139611
   }
 }
