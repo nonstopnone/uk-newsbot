@@ -40704,5 +40704,40 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1797730650.155097
+  },
+  "3ab175b9cba2c1197907b8b035c4b6ad": {
+    "is_relevant": true,
+    "reasoning": "This is a significant, time-sensitive report on a fatal house fire in Derry, Northern Ireland, involving a multi-agency response and community impact.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1797775207.770315
+  },
+  "0002ad47d8ce0e3da7fb64d54578fea1": {
+    "is_relevant": true,
+    "reasoning": "The article concerns the death of a British national abroad and involves an active international criminal investigation, which is of significant public interest in the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797775218.24974
+  },
+  "666b4e4c97c691b8abce47c9daaf9df6": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a serious violent crime and subsequent police action in the UK, which fits the criteria for hard news.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797775228.732498
+  },
+  "629de0e9796af0c01d231ced049a4348": {
+    "is_relevant": true,
+    "reasoning": "This is a significant story regarding UK politics, the relationship between the government and the monarchy, and constitutional reform proposals for the House of Lords.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797775237.553005
+  },
+  "4570ddb5ab22b36c8149d51d7c817f77": {
+    "is_relevant": false,
+    "reasoning": "This is a local interest/nature feature story and does not constitute hard news or major national interest under the specified criteria.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797775255.895068
   }
 }
