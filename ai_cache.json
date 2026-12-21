@@ -40746,5 +40746,54 @@
     "flair": "Sport",
     "provider": "Gemini",
     "timestamp": 1797790399.139611
+  },
+  "951c9410651efc6c78182b41a1f69192": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle and consumer advice article about home maintenance rather than hard news concerning UK politics, economy, or major public interest.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797841075.668102
+  },
+  "f5c89bf36fd857c6512a0957146ef16e": {
+    "is_relevant": true,
+    "reasoning": "This is a significant crime report involving multiple criminal convictions, sentencing at a Crown Court, and a major public interest angle on victims' rights within the UK legal system.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797841086.224574
+  },
+  "6accd07575f7bb4933a3d2e593855a35": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on government policy and housing infrastructure concerning homelessness in England, which is a major domestic issue.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797841094.807655
+  },
+  "c7dec54203e14886bcd89bfc518cbe51": {
+    "is_relevant": false,
+    "reasoning": "This is a celebrity-led human interest story focused on personal experience and advocacy regarding healthcare services rather than hard political or economic news.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797841104.911097
+  },
+  "ad699753333e2340a04a487a7c5436f1": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on the systemic failure of UK emergency services and infrastructure, which is a matter of public interest and safety.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1797841114.432901
+  },
+  "ae51d0ff5ce6a00b0b3551ad7602d62a": {
+    "is_relevant": true,
+    "reasoning": "The Lockerbie bombing is a significant historical event in the UK involving Scottish jurisdiction, and the upcoming trial is a major legal development of substantial public interest.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797841123.797879
+  },
+  "590e37bb8b667de07340a610609f9c10": {
+    "is_relevant": true,
+    "reasoning": "This is a significant UK criminal sentencing case involving serious crimes, occurring within the British legal system.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797841132.002876
   }
 }
