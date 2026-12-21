@@ -40795,5 +40795,54 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1797841132.002876
+  },
+  "0b51d7bf466af0d1a8bba03806750e5f": {
+    "is_relevant": true,
+    "reasoning": "This is a report on ongoing court proceedings involving a member of the Royal family and potential criminal charges, which is a matter of public legal interest in the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797877932.307693
+  },
+  "2621af1ff652acd3258805c4c6caa679": {
+    "is_relevant": true,
+    "reasoning": "This is a significant health and safety incident involving a major public event in the UK, involving regulatory enforcement and serious injuries.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1797877943.617517
+  },
+  "8be083110dfeb85050d68499a79be9be": {
+    "is_relevant": true,
+    "reasoning": "This is a significant, tragic domestic event involving multiple fatalities in Northern Ireland that is of major public interest in the UK.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1797877954.697618
+  },
+  "f0e143664b58478c5e660ecee624e196": {
+    "is_relevant": true,
+    "reasoning": "This is a significant crime and safety incident involving a fatality and ongoing police investigation within the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797877981.253886
+  },
+  "827cbd8043e266b04524eb1eb3772a73": {
+    "is_relevant": false,
+    "reasoning": "This is a travel guide/lifestyle piece about visiting Vienna and does not constitute hard news relevant to a UK audience.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797877995.469491
+  },
+  "7c4ca309080bb01a67a77969b11596b6": {
+    "is_relevant": true,
+    "reasoning": "This is a significant UK criminal sentencing involving a major court case at Winchester Crown Court.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797878022.07109
+  },
+  "68e0b7fda0279a07ddb5ba661f2e83fd": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest/fluff story regarding police time usage rather than a report on a substantive crime or legal development.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797878032.152008
   }
 }
