@@ -40998,5 +40998,33 @@
     "flair": "Politics",
     "provider": "Gemini",
     "timestamp": 1797956927.469773
+  },
+  "0004abcd2e73f360f23a4205ea45b869": {
+    "is_relevant": true,
+    "reasoning": "This is a significant immigration and legal matter involving a UK citizen's deportation from the US, which has garnered domestic media attention.",
+    "flair": "Immigration",
+    "provider": "Gemini",
+    "timestamp": 1797976051.536912
+  },
+  "afec09fd1f5354b36e01a5caa290e276": {
+    "is_relevant": true,
+    "reasoning": "The article concerns a judicial extradition proceeding taking place in a UK magistrates' court involving an individual currently residing in the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797976061.830266
+  },
+  "466938e154e5e64d254e178d18385718": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a serious violent crime and an ongoing police murder investigation in London, which constitutes hard news relevant to the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797976071.273194
+  },
+  "371088d5081b68f953b352fefb6b51bc": {
+    "is_relevant": true,
+    "reasoning": "This is a significant news story involving the First Minister of Scotland addressing a major healthcare crisis and reports of avoidable patient deaths within the NHS.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797976079.860084
   }
 }
