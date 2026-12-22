@@ -40844,5 +40844,19 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1797878032.152008
+  },
+  "c6ac3aeef2b61dd66d689dc7d65b1744": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest lifestyle/consumer advice piece rather than hard news, politics, or a significant public safety alert.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797901825.038254
+  },
+  "e852b0a07d49b321d8269b1041c0c231": {
+    "is_relevant": true,
+    "reasoning": "This is a significant institutional development involving a high-profile former government minister and one of the UK's leading academic institutions, which constitutes serious domestic news.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797901831.989997
   }
 }
