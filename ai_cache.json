@@ -40858,5 +40858,40 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1797901831.989997
+  },
+  "0d10536def0792079386e3bceeaf1dd7": {
+    "is_relevant": true,
+    "reasoning": "This concerns a significant data breach involving a UK government agency, HMRC, and has prompted a direct challenge from a Member of Parliament, making it a matter of public interest and political accountability.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797927681.971565
+  },
+  "591bbe0d70f7ebe9d6b85a64a243431f": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on a murder conviction and ongoing legal proceedings in a UK court, which falls under serious crime and legal reporting.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797927690.438622
+  },
+  "067a06c1a266651b49e5ac103a98c311": {
+    "is_relevant": true,
+    "reasoning": "This is a significant UK crime and legal story involving a life sentencing and calls for legislative reform regarding consent laws.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797927699.369756
+  },
+  "c6b5a53ea74a624cc2965c0c54f3bd5a": {
+    "is_relevant": true,
+    "reasoning": "The article reports on significant financial crime directly affecting the NHS, which is a core pillar of UK public infrastructure and government spending.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797927711.447511
+  },
+  "d7fa07b1b7a378606bb9511c416a7951": {
+    "is_relevant": true,
+    "reasoning": "This article discusses significant changes to UK immigration policy and their impact on the UK's scientific sector, which is a matter of clear national interest.",
+    "flair": "Immigration",
+    "provider": "Gemini",
+    "timestamp": 1797927723.654607
   }
 }
