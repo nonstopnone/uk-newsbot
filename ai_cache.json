@@ -40893,5 +40893,110 @@
     "flair": "Immigration",
     "provider": "Gemini",
     "timestamp": 1797927723.654607
+  },
+  "e5db8a6f6cba8882454c2089fba879f9": {
+    "is_relevant": true,
+    "reasoning": "The article details a criminal conviction involving a member of the Royal Family and a security incident on a royal estate, which falls under the 'Crime & Legal' and 'Royals' domains.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797956780.606545
+  },
+  "3ccdf74b45a7ab18cb85988a64414068": {
+    "is_relevant": true,
+    "reasoning": "This is a significant UK criminal trial involving multiple convictions and comments from a prominent political figure on a matter of public safety.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797956789.828342
+  },
+  "eb3f7ec8d32bad7b47e81c41e52995e3": {
+    "is_relevant": false,
+    "reasoning": "This is a local interest/human interest piece focused on a sporting celebrity receiving a symbolic civic award, which does not constitute hard news for a breaking UK news subreddit.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797956802.801314
+  },
+  "2805916df81da3f1c3e2fae2ac2cf312": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report concerning the First Minister of Scotland addressing a major healthcare scandal and staff safety issues within the NHS, which is core UK public interest news.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797956809.796215
+  },
+  "2ee2decd2b4943f41f6bfca17aa9dd37": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on a criminal case heard at a UK Crown Court regarding large-scale fraud and animal welfare offences, which is a matter of public interest.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797956818.168581
+  },
+  "7882bcb091363bcbe1331201e0491f44": {
+    "is_relevant": false,
+    "reasoning": "This is a consumer/retail interest story regarding supermarket pricing strategies and does not constitute hard news or a major systemic impact on the UK economy or political landscape.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797956829.935203
+  },
+  "97ecb005431d1bbc8f88d0e58eff92f3": {
+    "is_relevant": true,
+    "reasoning": "This is a significant criminal case involving a murder and extradition to the UK, which falls squarely under serious crime and legal proceedings.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797956841.19641
+  },
+  "498a0d0b08e7ffcce429d97ad36e3977": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest story concerning a personal health anecdote rather than hard news, public policy, or significant systemic UK event.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797956851.312934
+  },
+  "ff218854e9f55c5e6a887b1adff006d0": {
+    "is_relevant": true,
+    "reasoning": "This is a significant financial development involving a state-owned broadcaster and its assets, which directly relates to the UK economy and public sector media landscape.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1797956866.132734
+  },
+  "03a14eb40cb865cfa25dcdf472654691": {
+    "is_relevant": true,
+    "reasoning": "This is a significant policy development concerning the NHS, which is a core pillar of UK public services and directly impacts patient privacy nationwide.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797956877.842036
+  },
+  "63b6e29fbb72efe08d7edde4f97fc5a9": {
+    "is_relevant": true,
+    "reasoning": "This report concerns the criminal conduct and political history of a former UK MP, which is a matter of significant public interest and legal relevance.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797956888.338198
+  },
+  "031195bf3e799e64734cbbf51a36328d": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a criminal conviction and safety enforcement action by a local council regarding the sale of illegal, hazardous goods to the public.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797956898.973215
+  },
+  "3354857260461d03b62b026c02bd78ae": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a criminal sentencing at a UK crown court involving significant public disorder and violence against police officers in Birmingham.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797956907.631551
+  },
+  "c285a37cdb869b9338fc52afadf7a5c8": {
+    "is_relevant": false,
+    "reasoning": "This is a local interest/arts lifestyle story that does not constitute hard news or have a material impact on UK national affairs.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1797956918.837185
+  },
+  "59d0a06192d42949651caed5e2538cf4": {
+    "is_relevant": true,
+    "reasoning": "The article discusses proposed UK government policy and public guidance regarding children's smartphone usage, which is a matter of national public policy.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1797956927.469773
   }
 }

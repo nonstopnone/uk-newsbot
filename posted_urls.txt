@@ -1,5 +1,3 @@
-2026-12-15T12:25:18.288759+00:00|https://www.bbc.co.uk/news/articles/c5742ykn02vro|man found guilty of murdering friend whose body was found in freezer|518e01a6354d03c974b893ef9dca8d5c
-2026-12-15T12:25:20.817516+00:00|https://www.bbc.co.uk/news/articles/c2l9vvj097lo|car finance compensation scheme axed how does it affect you|b191aec624e1c8e442d1015ad6d4882e
 2026-12-16T06:17:28.084285+00:00|https://news.sky.com/story/uks-alarmingly-exposed-food-supply-at-risk-from-extreme-weather-and-cyber-attacks-mps-warn-13624286|no contingency plan for uks alarmingly exposed food supply mps warn|51ead766805668d5d5b665f44af3358d
 2026-12-16T17:45:37.442973+00:00|https://www.bbc.co.uk/news/articles/cw4gn1nlz717o|exmp guilty of sexually assaulting woman|69a1dcd89935cd9565e301192146a91e
 2026-12-16T17:45:39.772353+00:00|https://www.bbc.co.uk/news/articles/cmzx9l2w4920o|man who plotted terror attacks jailed for 20 years|aaedf9b41096701de2e3e4e2aa35629c
@@ -61,3 +59,7 @@
 2026-12-22T01:10:37.877707+00:00|https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-duties-amid-misconduct-probe-13626619|cambridge university chancellor asked to step back amid misconduct probe|e852b0a07d49b321d8269b1041c0c231
 2026-12-22T08:22:04.188383+00:00|https://www.bbc.co.uk/news/articles/ckg558lj0m70o|government borrows less than expected in november|54c6829bfaff513fc9d520c558c22714
 2026-12-22T08:22:06.660783+00:00|https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo|hmrc denies covering up hack stealing 85 million peoples data|0d10536def0792079386e3bceeaf1dd7
+2026-12-22T16:28:47.931445+00:00|https://www.bbc.co.uk/news/articles/cw200mzxd5y2o|man convicted of threatening andrew mountbattenwindsor|e5db8a6f6cba8882454c2089fba879f9
+2026-12-22T16:28:50.603770+00:00|https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo|burnham says men and boys need to call out abuse after joanne young case|3ccdf74b45a7ab18cb85988a64414068
+2026-12-22T16:28:53.024179+00:00|https://news.sky.com/story/channel-4-eyes-sale-of-start-up-stakes-to-lexham-partners-13626837|channel 4 eyes sale of startup stakes to lexham partners|ff218854e9f55c5e6a887b1adff006d0
+2026-12-22T16:28:55.459705+00:00|https://news.sky.com/story/nhs-proposes-crackdown-on-patient-records-snooping-in-new-contract-13626832|nhs proposes crackdown on patient records snooping in new contract|03a14eb40cb865cfa25dcdf472654691
