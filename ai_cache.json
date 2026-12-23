@@ -41054,5 +41054,61 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1798013516.478447
+  },
+  "944a38835c2977afa750f4f30c0071da": {
+    "is_relevant": true,
+    "reasoning": "This is a significant crime story involving a sitting UK MP and former government minister, which is of clear public interest.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798042406.888828
+  },
+  "53dbad19fdbb81d0a1d55f59e293f690": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a serious criminal charge and ongoing court proceedings within the UK, which constitutes hard news.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798042416.625244
+  },
+  "4861a2e64b9c049583ae2e053a2bd79c": {
+    "is_relevant": true,
+    "reasoning": "This is a significant regulatory change involving the Competition and Markets Authority that directly affects consumer costs for a large portion of the UK population.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1798042426.888547
+  },
+  "71418a6f84c1d77181480cbb0754a879": {
+    "is_relevant": true,
+    "reasoning": "This is a significant, tragic event involving multiple fatalities in a UK jurisdiction (Northern Ireland) that is a matter of serious public record.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798042435.256475
+  },
+  "a4404f419f476da6cc1fe16243e9e042": {
+    "is_relevant": true,
+    "reasoning": "This is a significant legal and immigration case involving a high-profile criminal conviction and the deportation of a foreign national, which is of clear public interest in the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798042444.448478
+  },
+  "c8c3140a0b8a931404a81a9fc7bc9b07": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report regarding the conviction and sentencing of a former Metropolitan Police officer for serious criminal offences, which is a matter of public interest.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798042453.626429
+  },
+  "f313229e3384113f4b6102574b047165": {
+    "is_relevant": true,
+    "reasoning": "The article reports on a serious criminal charge involving a professional footballer in the UK, which falls under crime and legal reporting.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798042463.522438
+  },
+  "7f8b1f9ac9bddf45eb129c7ad3597c95": {
+    "is_relevant": true,
+    "reasoning": "The article reports on a significant ongoing legal case involving a high-profile figure, falling under UK court proceedings and crime reporting.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798042473.643883
   }
 }
