@@ -41110,5 +41110,19 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1798042473.643883
+  },
+  "8aa09bc2823bb7768be92a7ac82451a5": {
+    "is_relevant": true,
+    "reasoning": "The BBC is a major UK public institution and this involves serious threats to the safety of UK-based journalists and employees, constituting a significant security and international relations issue.",
+    "flair": "Notable International News🌍",
+    "provider": "Gemini",
+    "timestamp": 1798062409.682231
+  },
+  "442be0be150c5e6e97904aa83f971f94": {
+    "is_relevant": false,
+    "reasoning": "This is a minor local interest story regarding a traffic offense and does not constitute hard news or a significant matter of public interest.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798062420.670248
   }
 }
