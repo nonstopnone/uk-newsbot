@@ -41033,5 +41033,26 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1797990930.461243
+  },
+  "f9f1e857f148acec6b38e9a83700f8e8": {
+    "is_relevant": false,
+    "reasoning": "This is a human interest/lifestyle opinion piece regarding an individual's personal business concerns rather than a significant UK news event.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798013499.335547
+  },
+  "72959ad2b372a4b1f3058112f1079966": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on a death caused by structural failure in a London residential building, leading to a public safety campaign regarding national housing standards and an ongoing police investigation.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798013507.832259
+  },
+  "518045a1a79151a75574281442bbcd85": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest/lifestyle story about a fossil discovery and does not constitute hard news or a significant event relevant to the national interest.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798013516.478447
   }
 }
