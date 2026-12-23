@@ -41026,5 +41026,12 @@
     "flair": "Politics",
     "provider": "Gemini",
     "timestamp": 1797976079.860084
+  },
+  "a9baeeb3020fc057b5576bc9630e3427": {
+    "is_relevant": true,
+    "reasoning": "The article reports on a significant violent incident involving policing, public order, and subsequent criminal sentencing at Birmingham Crown Court.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1797990930.461243
   }
 }
