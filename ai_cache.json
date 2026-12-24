@@ -41201,5 +41201,75 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1798105581.344401
+  },
+  "f1a5ec2cb14ba1f2d5ab8ceb1ea98201": {
+    "is_relevant": true,
+    "reasoning": "The article reports on a significant disruption to London's major transport infrastructure which directly affects a large number of UK commuters and holidaymakers.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798131525.529857
+  },
+  "d2ebdc26cfbc956ad07e5934c8a01468": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a serious violent crime and subsequent police arrest within the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798131533.601437
+  },
+  "f2acbe583ea302db5116716dff1476f5": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a fatal stabbing and subsequent murder investigation in London, which falls under UK crime news.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798131544.456637
+  },
+  "eb794160892da1cc5eb3210241b1eb8b": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest lifestyle story about a charity event and celebrity donation, which does not constitute hard news or a material impact on UK public policy.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798131552.431853
+  },
+  "43745bb27005c8bb7aece9a76a053f43": {
+    "is_relevant": true,
+    "reasoning": "This is a significant environmental and public safety incident affecting a local area of the UK, requiring ongoing caution from the public.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798131561.249022
+  },
+  "eeac9f3313cc441a9e8cfc7e09ec40dc": {
+    "is_relevant": false,
+    "reasoning": "This is a seasonal lifestyle and human-interest story regarding a local market tradition rather than hard news impacting UK politics, economy, or national infrastructure.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798132773.767055
+  },
+  "8f8c4d30184e79e1091ad192c1437d76": {
+    "is_relevant": true,
+    "reasoning": "This is a significant corporate takeover involving a major FTSE 100 company and a Bristol-based employer, which has a material impact on the UK economy and stock market.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1798132782.37057
+  },
+  "ca7226f8b212e4f4e818dc244dd53497": {
+    "is_relevant": true,
+    "reasoning": "This is a serious criminal case involving attempted murder charges and firearm offenses, which is highly relevant to UK crime and legal reporting.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798132792.090779
+  },
+  "6117d9112e61434240113b66c22c622e": {
+    "is_relevant": true,
+    "reasoning": "This is a significant update regarding Premier League managerial appointments and high-level England coaching staff, which is a major topic of interest for the UK sports news cycle.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1798133454.540424
+  },
+  "d37ba0badbafb1031f653766aa7d6a36": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on an organised crime investigation and court proceedings involving a targeted shooting in Glasgow, falling under serious crime and legal reporting.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798133464.721951
   }
 }
