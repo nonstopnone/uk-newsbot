@@ -41124,5 +41124,33 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1798062420.670248
+  },
+  "74898d24118b57e7723c557725f4825d": {
+    "is_relevant": true,
+    "reasoning": "This is a significant story concerning the leader of a major UK political party and his interaction with public institutions, which is directly relevant to UK politics.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1798078212.067208
+  },
+  "530a83f01e025d369e037aca6fb6a6b1": {
+    "is_relevant": false,
+    "reasoning": "The article primarily focuses on the death of an American actor, which does not constitute hard UK news. While it mentions a domestic political quote in passing, it is an entertainment-focused roundup of tabloid front pages.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798078222.205017
+  },
+  "837a9eaabf4f6673008bbb8a57bb709f": {
+    "is_relevant": true,
+    "reasoning": "This is a significant national security and infrastructure development involving UK military airspace and defence sites.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798078229.16513
+  },
+  "d6640f14b0ff9e48d726838760e4df0d": {
+    "is_relevant": true,
+    "reasoning": "The article concerns the annual Christmas message from the British monarch, which is a significant cultural and constitutional event in the UK.",
+    "flair": "Royals",
+    "provider": "Gemini",
+    "timestamp": 1798078354.930323
   }
 }
