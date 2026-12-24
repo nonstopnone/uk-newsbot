@@ -41152,5 +41152,54 @@
     "flair": "Royals",
     "provider": "Gemini",
     "timestamp": 1798078354.930323
+  },
+  "6e3461b1603a3e235773d24bf76b214b": {
+    "is_relevant": true,
+    "reasoning": "This is a significant national security and policy development concerning UK military infrastructure and the application of the Armed Forces Act.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798105518.343182
+  },
+  "25cd354bc7a86ab7f34dcd39a7ec6d8e": {
+    "is_relevant": true,
+    "reasoning": "This is a significant crime story involving a fraudulent scheme targeting a vulnerable UK family, which is a matter of public interest and potential legal action.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798105528.097822
+  },
+  "e3ca85dddd913bf17013449721647571": {
+    "is_relevant": true,
+    "reasoning": "This is a criminal investigation involving a Member of Parliament and high-profile theft, which falls under Crime & Legal.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798105543.752114
+  },
+  "48389b9310e0b5dd48fb5872bd981fff": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle/human interest piece focused on individual experiences during the festive season, rather than hard news or significant policy updates regarding unemployment.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798105550.819301
+  },
+  "30227b510ca8a56982a03e62ca845f8f": {
+    "is_relevant": true,
+    "reasoning": "This concerns a high-profile former UK Defence Secretary facing legal action from a hostile state, which is a matter of significant national security and international relations interest.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1798105560.759151
+  },
+  "71e107f5327ae87a3e10d2b09d83481d": {
+    "is_relevant": true,
+    "reasoning": "This concerns major UK infrastructure (HS2) and its impact on residents, which is a matter of legitimate public interest regarding UK transport policy and construction oversight.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798105570.838425
+  },
+  "2185be223d2596f610102aad3a98d16a": {
+    "is_relevant": false,
+    "reasoning": "This is a specialist story regarding internal Church of England administrative processes, which does not constitute hard news regarding UK politics, economy, or national infrastructure.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798105581.344401
   }
 }
