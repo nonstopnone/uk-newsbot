@@ -41271,5 +41271,33 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1798133464.721951
+  },
+  "daea0b92e1a625719a30ab9aefaae0fa": {
+    "is_relevant": true,
+    "reasoning": "This is a significant, time-sensitive incident involving a fatality and an ongoing investigation by the police watchdog (IOPC) in the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798149131.252319
+  },
+  "e537794e89d8f397e085e26e344eeb1e": {
+    "is_relevant": false,
+    "reasoning": "This is a local human interest story regarding a private housing dispute, which does not meet the criteria for national news significance or structural UK impact.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798149139.695688
+  },
+  "0d2eded18d56ea9bf26487f440750b84": {
+    "is_relevant": true,
+    "reasoning": "This is a significant public safety warning from a national organisation affecting multiple regions across the UK during a popular public tradition.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798149149.761653
+  },
+  "ea189a79e727a3fcc563e664e22199aa": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest/lifestyle feature about Christmas activities in a hospital rather than hard news concerning UK policy, significant events, or critical issues.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798149158.647703
   }
 }
