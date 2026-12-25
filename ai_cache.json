@@ -41320,5 +41320,47 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1798192033.101294
+  },
+  "cfe647e9b53d09494d1cfb2db7b0127d": {
+    "is_relevant": true,
+    "reasoning": "The King's Christmas broadcast is a significant annual event involving the British Head of State and is considered major UK news.",
+    "flair": "Royals",
+    "provider": "Gemini",
+    "timestamp": 1798217944.030103
+  },
+  "a57f0336db815b88db77e97845eb1cc3": {
+    "is_relevant": false,
+    "reasoning": "This is an entertainment and pop-culture news story regarding music charts, which falls under lifestyle/culture fluff and does not meet the 'hard news' criteria for r/BreakingUKNews.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798217952.328048
+  },
+  "8ac1690b3acfc996b5272246cf0bb219": {
+    "is_relevant": true,
+    "reasoning": "The King's annual Christmas message is a significant national broadcast involving the British Monarch, which is highly relevant to the UK audience.",
+    "flair": "Royals",
+    "provider": "Gemini",
+    "timestamp": 1798217962.851231
+  },
+  "1aeadd622aa47c09f19ccdd892164384": {
+    "is_relevant": true,
+    "reasoning": "The article reports on the traditional Christmas movements of the British Royal Family, which is a key category for UK news and interest.",
+    "flair": "Royals",
+    "provider": "Gemini",
+    "timestamp": 1798217972.97774
+  },
+  "6549e7ba8f7245baf3c07b1f43aaba43": {
+    "is_relevant": false,
+    "reasoning": "This is a seasonal lifestyle and human interest story rather than hard news or a significant event affecting the UK public interest.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798217982.837036
+  },
+  "13ea2b8935f8aaedcbdfb6b5308500ed": {
+    "is_relevant": false,
+    "reasoning": "This article covers a religious leader's sermon and social commentary, which falls under lifestyle and opinion/perspective rather than hard news or a material development in UK governance, law, or economy.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798217991.803839
   }
 }
