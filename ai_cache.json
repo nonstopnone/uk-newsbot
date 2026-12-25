@@ -41362,5 +41362,12 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1798217991.803839
+  },
+  "029a67020c71e474b1e6fb420b8714fd": {
+    "is_relevant": false,
+    "reasoning": "This is an entertainment/lifestyle news piece about a television programme, which falls under the excluded category of fluff.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798235520.072125
   }
 }
