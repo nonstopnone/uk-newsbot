@@ -1,5 +1,3 @@
-2026-12-18T07:39:26.377510+00:00|https://www.bbc.co.uk/news/articles/cm2l5pv8zg7ro|swim england delays historic safeguarding review after missing cases|500c7dd9311d624a68d1f95be2bc8c7c
-2026-12-18T07:39:28.984105+00:00|https://www.bbc.co.uk/news/articles/cw1mddpmd47po|uks first plastic wet wipes ban begins in wales but enforcement is limited|2133a09c8b3f8510bcaefb7dc7d69490
 2026-12-18T14:38:19.969645+00:00|https://www.bbc.co.uk/news/articles/cwnv44l877q6o|chloe mitchells killer was among nis most dangerous sex offenders|9dbe362d539c3c8a48f082bee719b56b
 2026-12-18T14:38:22.586063+00:00|https://www.bbc.co.uk/news/articles/c6j4rrrjq4p4o|uks oldest indian restaurant must leave its home|28fecdb1bdb16f1f6698e6ec35358838
 2026-12-18T19:26:42.986471+00:00|https://www.bbc.co.uk/news/articles/cr4gngq496nyo|sir ranulph fiennes wife has power of attorney suspended over welfare concerns|63744191346c1cdf02ec1cae0662e780
@@ -59,3 +57,4 @@
 2026-12-24T21:52:39.264931+00:00|https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo|man 18 dies after being hit by police car|daea0b92e1a625719a30ab9aefaae0fa
 2026-12-24T21:52:41.861052+00:00|https://www.bbc.co.uk/weather/articles/c6eqqngr533po|warning for christmas day swims as large waves and high tides forecast|0d2eded18d56ea9bf26487f440750b84
 2026-12-25T02:03:29.173939+00:00|https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o|what its like to work the christmas shift by those on the nhs front line|dec3ae2e9199b7272f44c838476d05d1
+2026-12-25T09:47:13.555624+00:00|https://www.bbc.co.uk/news/articles/crz66j8wze87o|royal family to attend traditional christmas service at sandringham|0a77cdb1e3b69fdf32480f51e41a6e1d

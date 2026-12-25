@@ -41299,5 +41299,26 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1798149158.647703
+  },
+  "0a77cdb1e3b69fdf32480f51e41a6e1d": {
+    "is_relevant": true,
+    "reasoning": "The article concerns the Royal Family, which is a designated category for the subreddit and a topic of significant public interest in the UK.",
+    "flair": "Royals",
+    "provider": "Gemini",
+    "timestamp": 1798192012.911477
+  },
+  "2d7c27ba67b5c5acaa1c5f0643a50140": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle and human-interest feature story about an individual family's personal festive traditions, which does not constitute hard news.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798192022.552613
+  },
+  "15fc4802c586a1c9eb613bd8b3d984ce": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle and human interest story about beach hut ownership and does not constitute hard news or significant UK current affairs.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798192033.101294
   }
 }
