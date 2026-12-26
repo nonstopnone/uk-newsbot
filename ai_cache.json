@@ -41390,5 +41390,26 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1798250617.942881
+  },
+  "12fbf2133c3dc97062e077cd35723cc8": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle and personality profile piece concerning a reality TV contestant's career change, which does not constitute hard news or significant public interest for the subreddit.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798273207.025476
+  },
+  "e575b9d4fb50c92609f60eb6164c47e4": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest feature piece detailing a personal tragedy rather than hard news regarding policy, criminal justice proceedings, or major national events.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798273219.150133
+  },
+  "3539b58967d1a56ed23496cd3c7ebd04": {
+    "is_relevant": true,
+    "reasoning": "This report highlights a significant rise in workplace violence against staff within the Northern Ireland education sector, which is a matter of public interest and safety policy.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798273241.217752
   }
 }
