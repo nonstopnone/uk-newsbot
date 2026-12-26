@@ -41411,5 +41411,40 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1798273241.217752
+  },
+  "77d3cea8ac80c4200920458a43f48304": {
+    "is_relevant": false,
+    "reasoning": "This is a report on a football match, which falls under sports reporting and is explicitly excluded by the relevance guidelines.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798298916.664405
+  },
+  "dc620f7daf68a35a033729f4b1211254": {
+    "is_relevant": true,
+    "reasoning": "This is a report on UK retail sector performance and consumer spending habits, which serves as a key indicator of the UK economy.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1798298934.441442
+  },
+  "c44513124235492783e99804ed5d9128": {
+    "is_relevant": true,
+    "reasoning": "This is a significant crime report involving multiple police investigations into a convicted double murderer and rapist, which is a matter of serious public interest in the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798298954.607353
+  },
+  "7e2682c0e7459fcdca16202e0c239dc3": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on an ongoing criminal investigation involving a double killer and public safety concerns within the UK transport network.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798298974.913211
+  },
+  "187b973869647e5e9c97de14526a1586": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a fatal road traffic collision in Northern Ireland involving a police investigation, which falls under UK regional crime and emergency reporting.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798298983.599454
   }
 }
