@@ -1,5 +1,3 @@
-2026-12-18T23:17:18.969421+00:00|https://www.bbc.co.uk/news/articles/crgj3j26q4x4o|grooming gangs made victims dig their own graves inquiry told|0e31fe131e021aad5944f6d195623bda
-2026-12-18T23:17:21.386262+00:00|https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o|government publishes data on foreign national convictions after legal challenge|379582e8e18ee1cf1a5a56df178a77e2
 2026-12-19T09:49:28.389375+00:00|https://www.bbc.co.uk/news/articles/ckr5gg0g2zj1o|church gave cult priest licence to abuse says victim|e9c458d9669366820ca92db3c1128326
 2026-12-19T09:49:30.754313+00:00|https://www.bbc.co.uk/news/articles/crq5v5ddgn7wo|family of boy 12 who died after cardiac arrests say they were let down at every point|5f2001de439dda0e2f58a1e0a35d8200
 2026-12-19T09:49:33.254796+00:00|https://news.sky.com/story/cambridge-universitys-chancellor-steps-back-from-some-duties-after-serious-misconduct-probe-13625530|cambridge chancellor steps back from some duties after serious misconduct probe|154510ca780d0fcf65412fc27647bece
@@ -56,3 +54,4 @@
 2026-12-25T16:59:52.475312+00:00|https://www.bbc.co.uk/news/articles/c9m2201g30l7o|technology must never eclipse light of humanity king says in christmas broadcast|cfe647e9b53d09494d1cfb2db7b0127d
 2026-12-25T16:59:54.965014+00:00|https://www.bbc.co.uk/news/videos/cmjrr240nz4wo|watch the kings christmas message in full|8ac1690b3acfc996b5272246cf0bb219
 2026-12-25T21:52:00.700401+00:00|https://www.bbc.co.uk/weather/articles/cq74482xkpgzo|uk sees one of its mildest christmas days on record|1448f309558c5fe73f8d89e9c9b849f7
+2026-12-26T02:03:38.569027+00:00|https://www.bbc.co.uk/news/articles/cqe88n01xpn5o|the papers the king and ai and cancer waiting time target missed|6f65bd931e8c963ee423adb12b874f12

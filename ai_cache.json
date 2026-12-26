@@ -41369,5 +41369,26 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1798235520.072125
+  },
+  "2142ba2d29f243d6a4413dc82a06fb6a": {
+    "is_relevant": false,
+    "reasoning": "This story is a human interest/lifestyle report regarding lottery winnings and does not constitute hard news or a matter of significant public interest for the subreddit.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798250330.167768
+  },
+  "07eb4e8fcd85e8e9cef20e4b0eb788e9": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest lifestyle feature about a personal experience and is not considered hard news.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798250609.550083
+  },
+  "cb39d7d27a451de22a26c040989dc1e2": {
+    "is_relevant": false,
+    "reasoning": "This article is a consumer lifestyle piece about a toy craze, which does not meet the criteria for hard UK news.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798250617.942881
   }
 }
