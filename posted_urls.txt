@@ -1,7 +1,3 @@
-2026-12-19T19:29:13.711236+00:00|https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo|three dead in overnight house fire in londonderry|07606c261d03669047dc690ff55c1ff0
-2026-12-19T19:29:16.129512+00:00|https://www.telegraph.co.uk/cricket/2026/12/19/south-africa-england-first-test-day-three-live-latest|ruthless root leaves south africa needing a miracle|4d7dd298e818f160e46f6712b0d666a2
-2026-12-19T19:29:18.484543+00:00|https://www.bbc.co.uk/news/articles/cq98x89164weo|glasgow carnival ride accident was like watching a car crash|8393cc428c10a70f5cdf17720df35f88
-2026-12-19T19:29:20.845444+00:00|https://www.telegraph.co.uk/football/2026/12/19/brentford-vs-newcastle-live-score-premier-league-updates|brilliant barnes sinks brentford and sends tuchel a message|103b3b4d05c1ee72042a0d48d4a53dc8
 2026-12-19T22:43:04.982499+00:00|https://www.bbc.co.uk/news/articles/c617478zl2q8o|kings christmas message to come from highgrove for first time|69704825355ed873fa4719b33e6b6df1
 2026-12-20T14:00:56.552826+00:00|https://www.bbc.co.uk/news/articles/cmzxxldpdxp9o|victims of derry house fire named locally|3ab175b9cba2c1197907b8b035c4b6ad
 2026-12-20T14:00:59.160010+00:00|https://www.bbc.co.uk/weather/articles/c60rrwgerpzno|snow is on the way but will it last until christmas|2e188c8f9c69b35f7341e7082f15c767
@@ -53,3 +49,7 @@
 2026-12-26T15:29:44.562592+00:00|https://www.bbc.co.uk/weather/articles/cq1kkelz982mo|heavy rain and strong winds to disrupt boxing day plans|68d0932299753264bc42881bab1eb9b1
 2026-12-26T15:29:47.191531+00:00|https://www.bbc.co.uk/news/articles/cvy00939y8ydo|boxing day sales off to steady start early data suggests|dc620f7daf68a35a033729f4b1211254
 2026-12-26T15:29:49.919247+00:00|https://news.sky.com/story/double-killer-simon-levy-a-suspect-in-nine-other-incidents-on-public-transport-police-say-13627436|double killer simon levy a suspect in nine other incidents on public transport police say|7e2682c0e7459fcdca16202e0c239dc3
+2026-12-26T19:52:55.456945+00:00|https://www.bbc.co.uk/news/articles/cjdx15kwn5pko|the year a green surge changed londons politics|b07ac5e770d6bed7e9e864ae45ba4dc4
+2026-12-26T19:52:57.936741+00:00|https://www.bbc.co.uk/news/articles/cm79914yllelo|fire crews called after royal navy warship hms glasgow takes on water|52ceea143a720b0a9c40bb17c921e155
+2026-12-26T19:53:00.408369+00:00|https://www.telegraph.co.uk/football/2026/12/26/aston-villa-vs-leeds-united-live-score-premier-league-watch|calamitous own goal sinks leeds as emery reveals garnacho wants to leave villa|6e558e95327bc8d1cbcf3f7488f6eb29
+2026-12-26T19:53:02.883483+00:00|https://news.sky.com/story/flood-warnings-and-heavy-rain-follow-mild-christmas-day-temperatures-13627539|flood warnings and heavy rain follow mild christmas day temperatures|22bcc1c180e00027d9eab461a4c82d13

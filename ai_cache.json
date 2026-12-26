@@ -41446,5 +41446,33 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1798298983.599454
+  },
+  "642ea2f4731049f2c09d4a2e49bfed87": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle/consumer trends report regarding retail habits rather than significant economic policy, business news, or hard news affecting the UK at a national level.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798314746.412568
+  },
+  "514415cb677fefbc6356358c1ba2d2dd": {
+    "is_relevant": false,
+    "reasoning": "This article is a media industry analysis regarding Christmas television viewership figures and streaming trends, which falls under entertainment/lifestyle reporting rather than significant hard news.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798314756.194287
+  },
+  "ee3c628409c41a853c910a0b65b9a162": {
+    "is_relevant": false,
+    "reasoning": "The article is a sports match report regarding cricket, which is excluded from the subreddit's criteria for hard news.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798314764.87207
+  },
+  "22bcc1c180e00027d9eab461a4c82d13": {
+    "is_relevant": true,
+    "reasoning": "This is a significant weather-related news event involving widespread infrastructure warnings across the UK.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798314774.936865
   }
 }
