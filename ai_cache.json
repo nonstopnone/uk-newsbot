@@ -41481,5 +41481,26 @@
     "flair": "Breaking News",
     "provider": "Gemini",
     "timestamp": 1798343550.597517
+  },
+  "6d08da859051440a05fc9f65b2562ed0": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest lifestyle story about a charity shop find rather than significant hard news affecting the UK.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798368885.706115
+  },
+  "81d0828f1490b9bb66948fd4d1ccbbea": {
+    "is_relevant": false,
+    "reasoning": "This is a sports-focused human interest feature about a player's family life and personal expectations, which falls under sports lifestyle/commentary rather than hard breaking news.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798368895.897786
+  },
+  "f26dfe5ea48fdefdc3950d8c95155a3e": {
+    "is_relevant": true,
+    "reasoning": "This is a significant infrastructure event causing major disruption to UK transport networks across two nations.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798368906.109306
   }
 }
