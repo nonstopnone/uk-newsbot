@@ -41474,5 +41474,12 @@
     "flair": "Breaking News",
     "provider": "Gemini",
     "timestamp": 1798314774.936865
+  },
+  "273daa60e6d36fd0a96a131cf3f0509c": {
+    "is_relevant": true,
+    "reasoning": "The article covers multiple major UK news topics including national security, political polling, government defense strategy, and the cost of living crisis.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798343550.597517
   }
 }
