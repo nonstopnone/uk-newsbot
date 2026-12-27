@@ -41502,5 +41502,26 @@
     "flair": "Breaking News",
     "provider": "Gemini",
     "timestamp": 1798368906.109306
+  },
+  "94104890239ab7b2c0dd9de87120e9ce": {
+    "is_relevant": true,
+    "reasoning": "This is a significant, time-sensitive incident involving emergency services and major UK infrastructure disruption on the M40.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798391685.22017
+  },
+  "08c6904d888a91a2d565819347256404": {
+    "is_relevant": true,
+    "reasoning": "This is a report on the performance of the England national cricket team in a Test match, which falls under the sports category.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1798391698.182738
+  },
+  "799bbf675ae6ca22a0b49873c329689a": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on a murder charge involving a teenager in London, falling under the 'Crime & Legal' category.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798391706.788382
   }
 }
