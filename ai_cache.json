@@ -41523,5 +41523,33 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1798391706.788382
+  },
+  "cfb9ac3aa5762454672419df3ee9437a": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a major UK sporting event involving top-tier Premier League football teams.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1798408068.94108
+  },
+  "eca39bf7a748de782ee5e13cc1cad7f3": {
+    "is_relevant": true,
+    "reasoning": "This is a significant criminal investigation into a fatal house fire involving police arrests, which is a matter of public interest and legal concern in the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798408079.244354
+  },
+  "b7056a3e58c9c7ca617d2dd6342e9462": {
+    "is_relevant": true,
+    "reasoning": "This is a significant hard news report regarding a fatal emergency incident in the UK involving a police investigation.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798408088.52852
+  },
+  "e0a05a9f176f1625f9c87bc69bd4ed7e": {
+    "is_relevant": true,
+    "reasoning": "This concerns the constitutional status of Northern Ireland, a core part of the UK, and involves direct policy statements from the UK government's Northern Ireland Office.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1798408098.719918
   }
 }
