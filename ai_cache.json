@@ -41565,5 +41565,33 @@
     "flair": "Economy",
     "provider": "Gemini",
     "timestamp": 1798449267.902876
+  },
+  "359ffea40ddaa9593ece7fcec43ccac6": {
+    "is_relevant": true,
+    "reasoning": "This is a significant international event involving military action that has prompted a formal diplomatic response from the UK government and triggered direct parliamentary pressure on the Prime Minister.",
+    "flair": "Notable International News🌍",
+    "provider": "Gemini",
+    "timestamp": 1798489914.81363
+  },
+  "fb0771ddd6e67d32f9983c09f38600dc": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a professional rugby union match within the Gallagher Premiership, which is a major UK sports league.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1798489924.633057
+  },
+  "ec6f63801b6a2777d27658473c9bf820": {
+    "is_relevant": true,
+    "reasoning": "The detention of British citizens in foreign prisons is a matter of significant national interest involving the UK Foreign Office and diplomatic relations.",
+    "flair": "Notable International News🌍",
+    "provider": "Gemini",
+    "timestamp": 1798489934.280181
+  },
+  "86d44a8ab1b24441d716c7b9ec610291": {
+    "is_relevant": true,
+    "reasoning": "The article reports on a major international Test cricket match involving the England national team, which falls under UK sport coverage.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1798489942.819591
   }
 }
