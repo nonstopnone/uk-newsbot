@@ -41551,5 +41551,19 @@
     "flair": "Politics",
     "provider": "Gemini",
     "timestamp": 1798408098.719918
+  },
+  "2e9f40a794ea7a8e3bdd59fbec28b0d9": {
+    "is_relevant": false,
+    "reasoning": "This is a geopolitical event involving a foreign leader's return to their own country and does not have a material impact on the UK or involve UK interests.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798449136.924685
+  },
+  "63ab7f0ccdcc9bc5f46aee174e08a59f": {
+    "is_relevant": true,
+    "reasoning": "The article discusses public sector pay policy, the Treasury's economic stance, and potential industrial action, all of which are central issues in UK politics and the economy.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1798449267.902876
   }
 }
