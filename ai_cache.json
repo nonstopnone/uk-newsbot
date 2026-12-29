@@ -41656,5 +41656,61 @@
     "flair": "Politics",
     "provider": "Gemini",
     "timestamp": 1798545501.023093
+  },
+  "ae5c84002cb9390418d09d713bcbde17": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a fatal house fire in a part of the United Kingdom involving emergency services and local government representatives.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798572794.154324
+  },
+  "33555aaa268198873d66dce8c08d9982": {
+    "is_relevant": true,
+    "reasoning": "This concerns the potential insolvency of a major national retailer affecting 3,000 UK jobs, which is significant business and economic news.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1798572802.312559
+  },
+  "29c00eb7cace3d498b0ee7ade16d2a3c": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a police raid and subsequent licensing action in Central London, which falls under the category of crime and legal developments.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798572812.404534
+  },
+  "c0ff11e5c4c7674d96b40858a9cdddc6": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a serious criminal investigation, charges filed, and court proceedings regarding a murder in the UK, which fits the Crime & Legal category.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798572823.134718
+  },
+  "e6b03df02b5cbaa03d4dfb6e214c4f5e": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a major defeat for the England national cricket team, which falls under UK sports news.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1798572831.815847
+  },
+  "a33168d9addd52d2493fee6def8e98e4": {
+    "is_relevant": true,
+    "reasoning": "This is a significant diplomatic development regarding UK foreign policy and the Prime Minister's stance on military action by a key ally, which materially affects the UK's geopolitical standing.",
+    "flair": "Notable International News🌍",
+    "provider": "Gemini",
+    "timestamp": 1798572841.333303
+  },
+  "3437fe52f2d27e5096369af05d317775": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a criminal sentencing at a UK court involving a series of organized retail robberies, which constitutes hard news in the crime and legal category.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798572851.663439
+  },
+  "ceb17a2f855985984ffec117aca1af93": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report regarding the failure of critical infrastructure within the NHS, impacting patient care at a major UK hospital.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798572858.556406
   }
 }
