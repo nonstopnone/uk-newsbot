@@ -41593,5 +41593,68 @@
     "flair": "Sport",
     "provider": "Gemini",
     "timestamp": 1798489942.819591
+  },
+  "bd49ff61352da3f6fcd816418e1b6b52": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a serious criminal investigation, a fatal stabbing, and subsequent court proceedings in the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798545379.637388
+  },
+  "67b142046f08368636d5f5f13170ba68": {
+    "is_relevant": false,
+    "reasoning": "This is a report on global streaming viewing figures for an entertainment franchise, which constitutes lifestyle/culture reporting rather than hard UK news or significant political/economic developments.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798545391.497778
+  },
+  "258924c0ac6132e819b992b8b517272c": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a serious criminal investigation involving a murder arrest in London, which falls under core UK crime and legal reporting.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798545429.57798
+  },
+  "3a95a9a14ebd54613a8f5ccc29ea77d6": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report regarding the UK government's official diplomatic position on major international military action involving a close ally, which constitutes major UK political and foreign policy news.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1798545436.652185
+  },
+  "5fb16f29a910125e7d29dc82d78f9000": {
+    "is_relevant": true,
+    "reasoning": "The investigation concerns the BBC's compliance with Welsh language standards and the impact of funding cuts on public service broadcasting in a devolved nation, which is a matter of significant public interest in the UK.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1798545449.199182
+  },
+  "6d63443ef855b87784a080de6fe73540": {
+    "is_relevant": true,
+    "reasoning": "This is a significant local emergency incident involving fire services and road closures in a UK town, which qualifies as hard news.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798545457.650301
+  },
+  "ab4dc7fcb9f6f0756350eda7b48c5c03": {
+    "is_relevant": true,
+    "reasoning": "The potential collapse of a major government outsourcing partner is a significant matter of public interest affecting UK public services and the economy.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1798545474.597995
+  },
+  "baa97ae0fd616c896aed7d30a865a831": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest lifestyle story about a dog, which falls under prohibited content such as fluff and lifestyle news.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798545492.31264
+  },
+  "f8b4a3a40355d9243c9293c69ab6920c": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report on the state of NHS services and health policy in rural Wales, highlighting the impact of healthcare cuts on patients and families.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1798545501.023093
   }
 }
