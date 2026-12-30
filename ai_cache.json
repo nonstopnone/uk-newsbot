@@ -41712,5 +41712,33 @@
     "flair": "Breaking News",
     "provider": "Gemini",
     "timestamp": 1798572858.556406
+  },
+  "37bfd9b348a67cdc1aa6771fd57fe3d6": {
+    "is_relevant": true,
+    "reasoning": "The article discusses major international military conflict involving the US and Cuba which has significant diplomatic and security implications for the UK, and also reports on UK demographic shifts.",
+    "flair": "Notable International News🌍",
+    "provider": "Gemini",
+    "timestamp": 1798592788.697475
+  },
+  "f7598c92fa79effdc01af1cef4ea1325": {
+    "is_relevant": true,
+    "reasoning": "The article reports on a major UK sporting event involving a Premier League club, which is relevant to a UK audience.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1798592797.490784
+  },
+  "fb331ffa925081d536235425734ee1fa": {
+    "is_relevant": true,
+    "reasoning": "The death of a significant figure in British music history and the founder of the iconic Wigan Casino represents a notable event in UK cultural heritage.",
+    "flair": "Culture",
+    "provider": "Gemini",
+    "timestamp": 1798592807.30564
+  },
+  "6af7172a402800a63923e54f5ffbe856": {
+    "is_relevant": true,
+    "reasoning": "The article discusses national security threats to UK infrastructure, specifically highlighting incidents involving the DWP and UK supermarkets, which directly impacts the UK economy and public services.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798592815.358224
   }
 }
