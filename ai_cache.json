@@ -41740,5 +41740,40 @@
     "flair": "Breaking News",
     "provider": "Gemini",
     "timestamp": 1798592815.358224
+  },
+  "349358697bd3df98dd1e74e2b0842a07": {
+    "is_relevant": true,
+    "reasoning": "The death of a significant figure in British music history and cultural heritage is considered relevant news for a UK audience.",
+    "flair": "Culture",
+    "provider": "Gemini",
+    "timestamp": 1798620857.111767
+  },
+  "430dc2778ea23a1a7da80955293e02c5": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle/entertainment interview regarding the creative decisions of a screenwriter, which does not constitute hard news or a significant event relevant to the UK public interest.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798620868.187924
+  },
+  "2c6b3c4a95c4532b16d08787bb5904fd": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle/human interest piece about parenting and celebrity reading habits, which does not meet the criteria for hard news relevant to UK governance, economy, or security.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798620877.642282
+  },
+  "b90bd49b1b172f1c8b3ceae1bbc5af3e": {
+    "is_relevant": true,
+    "reasoning": "The article details significant security threats to UK infrastructure, including DWP benefits systems and essential services, which directly impacts national security and public services.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798620887.876819
+  },
+  "58053d9eab94297212ce5544d20ae149": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report regarding the conduct of a medical professional and the handling of serious criminal allegations by the NHS and the Crown Office, which is a matter of public interest and legal concern in the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798620895.890469
   }
 }
