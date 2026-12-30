@@ -41817,5 +41817,19 @@
     "flair": "Culture",
     "provider": "Gemini",
     "timestamp": 1798650445.367591
+  },
+  "f035dfb3f8a33232cb34e55092d3b777": {
+    "is_relevant": true,
+    "reasoning": "This is a significant public safety incident in the UK involving mass casualties and emergency services intervention.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798670282.678775
+  },
+  "f9c7f916a1f644fee3d8b09c94bd7818": {
+    "is_relevant": true,
+    "reasoning": "This story concerns a legal and immigration matter involving a deportation order issued by the Home Office, which is a matter of significant public interest and policy.",
+    "flair": "Immigration",
+    "provider": "Gemini",
+    "timestamp": 1798670293.623824
   }
 }
