@@ -41775,5 +41775,47 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1798620895.890469
+  },
+  "22818f9454a9ae1bd36a4583718b6bee": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a serious criminal charge (murder) and subsequent court proceedings in London, falling squarely under UK crime and legal reporting.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798649138.923193
+  },
+  "eb4b61850db4eb00c47963e3c7cc69c4": {
+    "is_relevant": true,
+    "reasoning": "This is a significant update regarding the Parole Board's decision on a high-profile historical murder case in Wales, which falls under UK legal and criminal justice proceedings.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798649148.357163
+  },
+  "47b02c6193181172dc6635bf23eca4ae": {
+    "is_relevant": true,
+    "reasoning": "This is a significant UK legal and criminal justice case involving a sentencing hearing at a Magistrates' Court regarding animal welfare offences.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798650359.719781
+  },
+  "227533d6aa63400825ef4b3ed118d92a": {
+    "is_relevant": false,
+    "reasoning": "This is a human interest story and lifestyle piece, which falls under 'fluff' and does not meet the threshold for hard news relevance.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798650370.276822
+  },
+  "920ee5689bc4b769eefc7846bef091c2": {
+    "is_relevant": true,
+    "reasoning": "The article concerns a Home Office deportation case and ongoing legal proceedings within the UK justice system, which falls under immigration and legal policy.",
+    "flair": "Immigration",
+    "provider": "Gemini",
+    "timestamp": 1798650404.069974
+  },
+  "694bb75c513ae055d43f5fed37fe781f": {
+    "is_relevant": true,
+    "reasoning": "This is a significant annual national cultural event in Scotland that attracts large crowds and carries heritage importance, fitting the criteria for Culture.",
+    "flair": "Culture",
+    "provider": "Gemini",
+    "timestamp": 1798650445.367591
   }
 }
