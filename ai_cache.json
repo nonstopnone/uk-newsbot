@@ -41831,5 +41831,47 @@
     "flair": "Immigration",
     "provider": "Gemini",
     "timestamp": 1798670293.623824
+  },
+  "d4deb2da86f1dd062ec4a3ec08a69625": {
+    "is_relevant": true,
+    "reasoning": "The article discusses major UK infrastructure concerns regarding winter power grid stability and significant government policy criticisms concerning public safety and prisoner releases.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798687229.384508
+  },
+  "f923cc5985784e1537fe69c9bb299dca": {
+    "is_relevant": false,
+    "reasoning": "This article is entertainment/lifestyle news regarding a television programme and does not meet the criteria for hard news or significant public interest.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798687237.092973
+  },
+  "4723e81a07d4fbeedbb3499b1695094e": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle and health advice feature piece rather than hard news concerning UK politics, economy, or significant public interest events.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798687246.78163
+  },
+  "15168845506acfffcb5db7cb2ff2071a": {
+    "is_relevant": true,
+    "reasoning": "The article reports on significant infrastructure maintenance and the environmental impact of erosion on a major, recently completed national project. It falls under UK infrastructure and national interest.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798687256.549993
+  },
+  "6e48dc67e0319ca690e8ce5966b246ce": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest/lifestyle feature about pet adoption rather than hard news concerning UK public policy, national infrastructure, or major societal impact.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798687266.100258
+  },
+  "7497c6f515c105fcc2c189874eb614ff": {
+    "is_relevant": false,
+    "reasoning": "This is a celebrity human-interest profile/lifestyle piece and does not constitute hard news regarding UK politics, economy, crime, or other core criteria for the subreddit.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798687275.54685
   }
 }
