@@ -41922,5 +41922,40 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1798717898.877282
+  },
+  "9119702c27d34fa39ddcfb97ae85ca43": {
+    "is_relevant": true,
+    "reasoning": "This is a significant report regarding a criminal conviction and sentencing within the UK justice system involving border security.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798745027.506708
+  },
+  "55bb7992440e784cd2ac4219b39661e6": {
+    "is_relevant": false,
+    "reasoning": "This story concerns wildlife conservation and rewilding efforts, which falls under lifestyle or environmental interest rather than hard news categories such as politics, economy, or national security required for this subreddit.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798745038.269424
+  },
+  "f3ac4f9416bfb047be06d70819b18190": {
+    "is_relevant": true,
+    "reasoning": "This report concerns a criminal investigation into a murder in London and subsequent court proceedings at the Old Bailey.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798745046.641284
+  },
+  "6fa2b7b400f16a9acf67b115b8283f59": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest fluff piece about a social media prank rather than significant hard news or a matter of national importance.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798745056.015422
+  },
+  "51583208da20012e2d886e01ee48c78e": {
+    "is_relevant": true,
+    "reasoning": "This article discusses significant proposed policy changes to the UK's national broadcaster and media landscape by a political party, which constitutes substantive UK political and economic news.",
+    "flair": "Politics",
+    "provider": "Gemini",
+    "timestamp": 1798745066.841454
   }
 }
