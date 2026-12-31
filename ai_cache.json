@@ -41873,5 +41873,54 @@
     "flair": "",
     "provider": "Gemini",
     "timestamp": 1798687275.54685
+  },
+  "b2cb17e3bc641b8ff95b7dd889df3895": {
+    "is_relevant": true,
+    "reasoning": "This is a significant local emergency involving a fatality and multiple serious injuries, which falls under the category of police and emergency response news.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798717841.675849
+  },
+  "4d1c58aa8c9ac79bbca887ab80af2506": {
+    "is_relevant": false,
+    "reasoning": "This article is a lifestyle and event preview piece regarding New Year's celebrations, which does not constitute hard news or significant UK current affairs.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798717852.538086
+  },
+  "05522b693cb58b245bed09954526cef3": {
+    "is_relevant": true,
+    "reasoning": "The report directly concerns a UK national being trafficked and identifies a senior member of the Royal Family, which is of significant public interest in the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798717861.832616
+  },
+  "b7f31902beb40599f4ce2a6011e20328": {
+    "is_relevant": true,
+    "reasoning": "The involvement of a British citizen being trafficked is a matter of significant public interest and legal concern within the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798717871.145848
+  },
+  "bad413ef94e74fe7dfa2399948779627": {
+    "is_relevant": false,
+    "reasoning": "This is a seasonal lifestyle advice piece regarding meter readings rather than substantive economic news, policy change, or a significant report.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798717881.726331
+  },
+  "f2f2c3f5806d14a558a68e6a8a80a177": {
+    "is_relevant": true,
+    "reasoning": "This report concerns the significant earnings and financial performance of a major UK-based employer and taxpayer, which is a matter of public economic interest.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1798717890.029346
+  },
+  "1d50f6170dcadf30e3859b7a1a1cb787": {
+    "is_relevant": false,
+    "reasoning": "This article is a sports analysis piece regarding Manchester United's team performance and managerial tenure, which falls under sports journalism/opinion rather than hard news.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798717898.877282
   }
 }

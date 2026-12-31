@@ -1,6 +1,3 @@
-2026-12-24T09:46:22.770649+00:00|https://www.bbc.co.uk/news/articles/c39wwrknqlg8o|drone restrictions introduced at over 150 uk defence sites|6e3461b1603a3e235773d24bf76b214b
-2026-12-24T09:46:25.351290+00:00|https://www.bbc.co.uk/news/articles/cm200pv5kye5o|mum of boy6 with childhood dementia targeted by scammers raising money in her name|25cd354bc7a86ab7f34dcd39a7ec6d8e
-2026-12-24T09:46:27.970123+00:00|https://news.sky.com/story/sir-ben-wallace-told-he-is-set-to-appear-in-a-russian-court-today-sky-news-understands-13627177|sir ben wallace says he was summoned to appear in a russian court today on terrorism charges|30227b510ca8a56982a03e62ca845f8f
 2026-12-24T17:31:05.373548+00:00|https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo|tube strike on new years eve called off|f1a5ec2cb14ba1f2d5ab8ceb1ea98201
 2026-12-24T17:31:07.844060+00:00|https://news.sky.com/story/murder-arrest-after-boy-17-found-stabbed-in-south-east-london-13627314|murder arrest after boy 17 found stabbed|d2ebdc26cfbc956ad07e5934c8a01468
 2026-12-24T17:31:10.157408+00:00|https://www.bbc.co.uk/news/articles/cmd66vw04228o|man arrested after teenager found with fatal stab wounds after car accident|f2acbe583ea302db5116716dff1476f5
@@ -58,3 +55,6 @@
 2026-12-31T03:21:20.752711+00:00|https://www.bbc.co.uk/news/articles/cmkggw51egl3o|englands recordbreaking coastal path facing rerouting in battle with sea|15168845506acfffcb5db7cb2ff2071a
 2026-12-31T03:21:23.370410+00:00|https://www.telegraph.co.uk/football/2026/12/30/fulham-vs-arsenal-live-score-latest-premier-league-updates|remarkable 70yard raya throw keeps arsenals title charge on track|7e83f524d39a1935e9f2682b063fc03b
 2026-12-31T03:21:25.824529+00:00|https://www.telegraph.co.uk/football/2026/12/30/aston-villa-vs-liverpool-live-score-latest-premier-league|liverpool stage stunning comeback after red card triggers villa implosion|351f70d74e9b72156e9e5c0fd57fe78b
+2026-12-31T11:51:39.422675+00:00|https://www.bbc.co.uk/news/articles/cm0445v9v4r0o|sabotage ruled out after hms glasgow warship flooded|d62f5480793cd600264129a47dbc7bf7
+2026-12-31T11:51:41.914617+00:00|https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo|teen dies and passengers hurt in car and bus crash|b2cb17e3bc641b8ff95b7dd889df3895
+2026-12-31T11:51:44.266332+00:00|https://news.sky.com/story/epstein-trafficked-woman-from-britain-to-new-mexico-ranch-new-report-claims-13628863|epstein trafficked woman from britain to new mexico ranch new report claims|b7f31902beb40599f4ce2a6011e20328
