@@ -41999,5 +41999,26 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1798765647.059652
+  },
+  "ca3a53d9a95fcb3a68ed1eeb1e8bb2fe": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a serious violent crime resulting in a fatality, which is directly relevant to UK law enforcement and public interest.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798794593.845559
+  },
+  "b3a79cce881706fdf903611bfe8316f8": {
+    "is_relevant": false,
+    "reasoning": "This is a feature story about a textiles project and local fashion initiative; it lacks the urgency or national significance required for hard news.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798794602.50384
+  },
+  "15105199e9a25c63dfbfda6c5c0f363f": {
+    "is_relevant": true,
+    "reasoning": "This is a significant change to national public infrastructure that affects the entire UK population.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798794612.013086
   }
 }
