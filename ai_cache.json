@@ -41957,5 +41957,47 @@
     "flair": "Politics",
     "provider": "Gemini",
     "timestamp": 1798745066.841454
+  },
+  "db40b00d08bcdf6040644c17f050d362": {
+    "is_relevant": false,
+    "reasoning": "The article describes a generic New Year address regarding social observations, which constitutes lifestyle/social commentary rather than hard news or a significant policy development.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798765598.659562
+  },
+  "288462eca7e5a73ab0d5487457801d15": {
+    "is_relevant": true,
+    "reasoning": "This is a direct report on new UK government consumer protection regulations that impact the national economy and household finances.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1798765608.880679
+  },
+  "c8580ae54ca87d8e411c70f0463cb92e": {
+    "is_relevant": true,
+    "reasoning": "The article covers significant national issues including rising living costs, household energy bills, and extreme weather warnings affecting the UK, which are matters of direct public concern.",
+    "flair": "Economy",
+    "provider": "Gemini",
+    "timestamp": 1798765619.832726
+  },
+  "6dc7191dfb1b9aed3ac6242c21d7d867": {
+    "is_relevant": true,
+    "reasoning": "This report concerns a public health investigation by the UK Health Security Agency into a cluster of E. coli cases linked to travel, which is a matter of significant health interest to the UK public.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798765628.486041
+  },
+  "4fc426614076663d9cdee968c6b1a5bf": {
+    "is_relevant": true,
+    "reasoning": "This report concerns a high-profile historical UK criminal case involving a Ministry of Justice statement and significant public interest regarding legal anonymity protections.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798765636.659604
+  },
+  "1bc773402b0f6a805504447fa1b27d88": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a fatal stabbing and a subsequent murder investigation in London, which falls under core crime and legal reporting.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798765647.059652
   }
 }

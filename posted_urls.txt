@@ -1,5 +1,3 @@
-2026-12-24T21:52:39.264931+00:00|https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo|man 18 dies after being hit by police car|daea0b92e1a625719a30ab9aefaae0fa
-2026-12-24T21:52:41.861052+00:00|https://www.bbc.co.uk/weather/articles/c6eqqngr533po|warning for christmas day swims as large waves and high tides forecast|0d2eded18d56ea9bf26487f440750b84
 2026-12-25T02:03:29.173939+00:00|https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o|what its like to work the christmas shift by those on the nhs front line|dec3ae2e9199b7272f44c838476d05d1
 2026-12-25T09:47:13.555624+00:00|https://www.bbc.co.uk/news/articles/crz66j8wze87o|royal family to attend traditional christmas service at sandringham|0a77cdb1e3b69fdf32480f51e41a6e1d
 2026-12-25T16:59:52.475312+00:00|https://www.bbc.co.uk/news/articles/c9m2201g30l7o|technology must never eclipse light of humanity king says in christmas broadcast|cfe647e9b53d09494d1cfb2db7b0127d
@@ -57,3 +55,5 @@
 2026-12-31T11:51:44.266332+00:00|https://news.sky.com/story/epstein-trafficked-woman-from-britain-to-new-mexico-ranch-new-report-claims-13628863|epstein trafficked woman from britain to new mexico ranch new report claims|b7f31902beb40599f4ce2a6011e20328
 2026-12-31T19:24:27.532886+00:00|https://www.bbc.co.uk/news/articles/cm4gg75y3nw9o|woman caught smuggling £400000 worth of cannabis from thailand to uk|9119702c27d34fa39ddcfb97ae85ca43
 2026-12-31T19:24:30.028353+00:00|https://www.bbc.co.uk/news/articles/cqx22g7npx1go|wallace gromits nick park strictlys shirley ballas and f1 star lando norris lead new year honours list|6e035ac9e7b3726bb9f38de68a04d1a7
+2027-01-01T01:07:27.512666+00:00|https://www.bbc.co.uk/news/articles/cq62p151y2exo|businesses must now make it easier to cancel an unwanted subscription heres how|288462eca7e5a73ab0d5487457801d15
+2027-01-01T01:07:29.829817+00:00|https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo|energy bills rise for millions as new price cap kicks in|f973b27a8c12b611c7a076de4690f6a5
