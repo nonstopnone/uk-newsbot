@@ -42055,5 +42055,19 @@
     "flair": "Crime & Legal",
     "provider": "Gemini",
     "timestamp": 1798826009.50597
+  },
+  "f24d8eae2fef52a296a8dbe1a30b6631": {
+    "is_relevant": true,
+    "reasoning": "This is a significant health-related news story involving the death of a child in a UK hospital and a public interest call to raise awareness about sepsis.",
+    "flair": "Breaking News",
+    "provider": "Gemini",
+    "timestamp": 1798844878.741195
+  },
+  "205a56a83774ec726cb22b5ddc7c7e5b": {
+    "is_relevant": false,
+    "reasoning": "This story is a lifestyle/personal interest piece regarding a politician's private marriage and does not constitute hard news or a material development in UK politics.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798844889.789402
   }
 }
