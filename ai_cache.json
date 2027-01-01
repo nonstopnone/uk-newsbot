@@ -42020,5 +42020,40 @@
     "flair": "Breaking News",
     "provider": "Gemini",
     "timestamp": 1798794612.013086
+  },
+  "10f77c696f7b255ad2befea75f9d00d4": {
+    "is_relevant": true,
+    "reasoning": "This report concerns a serious criminal investigation and court proceedings regarding a murder in London, which is a matter of direct public interest.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798825969.950586
+  },
+  "b0b055dfb08e5c4611082653725d1357": {
+    "is_relevant": false,
+    "reasoning": "The article is primarily a lifestyle/human interest piece focused on people and pets enjoying the snow, rather than substantive reporting on the impact of the weather event.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798825978.785779
+  },
+  "e128ff45bb00fc0e4fc41548ba7d31ba": {
+    "is_relevant": true,
+    "reasoning": "This is a serious criminal investigation involving a significant violent crime in the UK, which meets the criteria for hard news under the Crime & Legal category.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798825989.86293
+  },
+  "6d5aa9d5b424de2b88ed1bafb3e2ebb7": {
+    "is_relevant": false,
+    "reasoning": "This is a lifestyle and community event report which falls under fluff/human interest rather than hard news or significant UK current affairs.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798826000.610008
+  },
+  "0c3c4dc5ed1376838e9a151d681aed34": {
+    "is_relevant": true,
+    "reasoning": "The article reports on a serious criminal incident and subsequent court proceedings in London, which falls directly under Crime & Legal.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798826009.50597
   }
 }
