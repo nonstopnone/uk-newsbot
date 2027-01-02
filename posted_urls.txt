@@ -1,4 +1,3 @@
-2026-12-26T08:20:42.075341+00:00|https://www.bbc.co.uk/news/articles/c3wy02zej9ero|more than 12000 assaults on school staff in five years|3539b58967d1a56ed23496cd3c7ebd04
 2026-12-26T15:29:44.562592+00:00|https://www.bbc.co.uk/weather/articles/cq1kkelz982mo|heavy rain and strong winds to disrupt boxing day plans|68d0932299753264bc42881bab1eb9b1
 2026-12-26T15:29:47.191531+00:00|https://www.bbc.co.uk/news/articles/cvy00939y8ydo|boxing day sales off to steady start early data suggests|dc620f7daf68a35a033729f4b1211254
 2026-12-26T15:29:49.919247+00:00|https://news.sky.com/story/double-killer-simon-levy-a-suspect-in-nine-other-incidents-on-public-transport-police-say-13627436|double killer simon levy a suspect in nine other incidents on public transport police say|7e2682c0e7459fcdca16202e0c239dc3
@@ -62,3 +61,5 @@
 2027-01-02T04:30:40.351253+00:00|https://news.sky.com/story/uk-weather-warnings-for-ice-in-force-and-temperatures-could-fall-to-10c-13629266|weather warnings for ice and temperatures could fall to 10c|3c2c4a63283a86c98a4fd57989156469
 2027-01-02T04:30:42.891938+00:00|https://www.telegraph.co.uk/tennis/2027/01/01/raducanu-vs-parry-live-score-latest-united-cup-updates-gb|impressive emma raducanu wins first match in six months after injury layoff|ff2a7491d2a4b34c18e8d4b57e78fb11
 2027-01-02T04:30:45.401066+00:00|https://www.bbc.co.uk/news/articles/cv4gg681zw37o|burnham urged alternative to iran strikes in trump call no 10 says|ff8ee5b25a25f92680687308d7d1f72f
+2027-01-02T11:54:52.114949+00:00|https://www.bbc.co.uk/news/articles/cmn99jqdp9y0o|man 79 stabbed to death in brixton|e136fda5c32f896239c490ddedd079d1
+2027-01-02T11:54:54.651516+00:00|https://www.bbc.co.uk/news/articles/c60732v8z0jmo|zircon the spy satellite story that brought police to bbc scotland|3b01628fa0e27376392b3fa3ee777459

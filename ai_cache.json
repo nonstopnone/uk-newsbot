@@ -42097,5 +42097,33 @@
     "flair": "Politics",
     "provider": "Gemini",
     "timestamp": 1798864239.779674
+  },
+  "e136fda5c32f896239c490ddedd079d1": {
+    "is_relevant": true,
+    "reasoning": "This is a report on a serious violent crime and subsequent police investigation in London, which meets the criteria for hard news relevant to the UK.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798890864.9465
+  },
+  "5bc5578a49bc8e5fdfbd99fe8667d9a9": {
+    "is_relevant": false,
+    "reasoning": "This is a human-interest lifestyle story about a personal struggle with infertility and friendship, which does not constitute hard news or a matter of public policy significance for a UK audience.",
+    "flair": "",
+    "provider": "Gemini",
+    "timestamp": 1798890874.019978
+  },
+  "7c0fa25d815ad0eb8577332e58c69c94": {
+    "is_relevant": true,
+    "reasoning": "This is a significant legal development involving the UK military justice system and historical institutional discrimination against LGBT personnel, which is a matter of clear public interest.",
+    "flair": "Crime & Legal",
+    "provider": "Gemini",
+    "timestamp": 1798890883.205565
+  },
+  "e2db28925d3bfcef115f737b9242039f": {
+    "is_relevant": true,
+    "reasoning": "This is a significant result for a high-profile British athlete competing in a professional international tournament, which is relevant to UK sports news.",
+    "flair": "Sport",
+    "provider": "Gemini",
+    "timestamp": 1798890891.606147
   }
 }
